@@ -10,7 +10,7 @@
 **Outline source:** `08_STORY_ARCS/saga_01_the_broken_moon_detailed_outline.md`  
 **Target:** 50 panels · vertical scroll · English master  
 **Primary location:** Kurogane apartment building, lobby, enclosed street-side entrance and service corridor  
-**Characters:** Akira Kurogane, Amaya Kurogane, Cassian Veyr (reader-facing alias: Cassian Veyr (the Envoy)), unidentified intruders  
+**Characters:** Akira Kurogane, Amaya Kurogane, Cassian Veyr (reader-facing alias: the Envoy), unidentified intruders  
 **Relative chronology:** Direct continuation from Chapter 014. Exact elapsed time remains OPEN.
 
 ## 1. Chapter intent
@@ -26,7 +26,7 @@ The operative remains calm throughout. Amaya's brief silver defense can delay hi
 - Amaya remains visibly exhausted after the Chapter 014 silver seal. Any further silver defense is brief, costly, and only delays the operative.
 - The street barrier remains in place. Its creator, mechanics, boundaries, and duration remain unknown.
 - The unidentified intruders remain present in the environment but do not receive confirmed identities, species, ranks, or designs.
-- The man in black is a Black Seraphim human-facing operative. He introduces himself only as **“the Envoy”**; do not reveal his personal name, species, rank, or faction hierarchy.
+- Cassian Veyr is a Black Seraphim human-facing operative. He introduces himself only as **“the Envoy”**; do not reveal his personal name, species, rank, or faction hierarchy.
 - The operative knows private details about the Kurogane family, but the source and extent of his knowledge remain unexplained.
 - He claims cooperation can prevent further harm to Akira. Akira identifies contradictions and recognizes the offer as manipulation.
 - Amaya negotiates to buy Akira time and gives him a subtle signal toward a service exit.
@@ -42,7 +42,7 @@ The operative remains calm throughout. Amaya's brief silver defense can delay hi
 
 **Amaya:** Preserve silver-lavender hair, violet eyes, star-shaped earrings, and established outfit. Her fatigue should remain visible in posture, breathing, and small hand tremors.
 
-**Cassian Veyr (reader-facing alias: Cassian Veyr (the Envoy)):** Adult man with a composed, restrained presence; immaculate dark formal clothing without insignia, armor, wings, halo, or identifiable supernatural traits. His expression is courteous and difficult to read. Keep his design grounded and human-facing.
+**Cassian Veyr (reader-facing alias: the Envoy):** Adult man with a composed, restrained presence; immaculate dark formal clothing without insignia, armor, wings, halo, or identifiable supernatural traits. His expression is courteous and difficult to read. Keep his design grounded and human-facing.
 
 **Environment:** Continue the exact building-exit geography from Chapter 014. The barrier remains a subtle distortion outside. Service corridor should connect plausibly to the lobby/utility side of the building.
 
