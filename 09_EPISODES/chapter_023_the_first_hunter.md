@@ -9,7 +9,7 @@
 **Status:** CANON — assistant-authored revision under the creator's direct delegated 2026-12-31 story-development authority; artwork and publication remain separate gates
 **Target:** 50 vertical panels  
 **Primary location:** Disused transit spur and sealed service corridor  
-**Characters:** Akira Kurogane; the unidentified hunter (revealed as Soren Vale); distant hostile presence  
+**Characters:** Akira Kurogane; Soren Vale; distant hostile presence  
 **Chronology:** Immediately after Chapter 022
 
 ## 1. Chapter intent
