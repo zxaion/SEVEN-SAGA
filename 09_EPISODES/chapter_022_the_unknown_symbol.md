@@ -9,7 +9,7 @@
 **Status:** CANON — assistant-authored revision under the creator's direct delegated 2026-12-31 story-development authority; artwork and publication remain separate gates
 **Target:** 50 panels · vertical WEBTOON · English master  
 **Locations:** Akira's apartment, public records terminal, old transit district, disused station service entrance  
-**Characters:** Akira Kurogane, two unidentified figures, one hostile creature, unidentified person behind Akira  
+**Characters:** Akira Kurogane, two unidentified figures, Nhalvek (identity concealed in-story), Soren Vale (identity concealed until Chapter 023)  
 **Chronology:** Follows Chapter 021; exact elapsed time remains OPEN.
 
 ## 1. Chapter intent
@@ -26,7 +26,7 @@ A hostile creature patrols the perimeter. Akira avoids it rather than fighting. 
 - Moonveil Pendant remains passive and in Akira's possession. It provides no signal, direction, projection, message, or special viewing effect.
 - The clue is the incomplete mark Akira identified by comparing his sketch of the Envoy's insignia with the surviving incident record. Do not make the pendant reveal the mark.
 - Akira compares the mark with ordinary public records and an old utility map. The map's similar fragment is a lead, not proof of the location's purpose.
-- The hostile creature is not identified, explained, fought, or defeated. Akira avoids direct confrontation.
+- The Nhalvek is not identified, explained, fought, or defeated. Akira avoids direct confrontation.
 - The two figures remain unidentified. Do not identify their faction, species, ranks, or affiliations.
 - “Lunar extraction” and “failed perimeter” are overheard phrases only; their precise meanings remain unresolved.
 - The person who grabs Akira is not identified in this chapter. Do not reveal the Eclipse Order or the hunter's name until Chapter 023.
@@ -298,7 +298,7 @@ A hostile creature patrols the perimeter. Akira avoids it rather than fighting. 
 - **Visual:** A large indistinct creature silhouette moves behind a row of utility cabinets at the far end of the yard.
 - **Dialogue:** —
 - **SFX:** Heavy scrape, distant
-- **Image prompt:** Distant partially obscured hostile creature silhouette moving behind utility cabinets in abandoned station yard, no gore, no clear species, atmospheric manhwa.
+- **Image prompt:** Distant partially obscured Nhalvek silhouette moving behind utility cabinets in abandoned station yard, no gore, no clear species, atmospheric manhwa.
 - **Visual execution detail:**
   - **Camera/composition:** Long-lens view through a narrow gap between utility cabinets. Keep the creature small in frame and partially blocked by the cabinet edges.
   - **Creature design:** A tall, narrow, asymmetrical charcoal silhouette passes behind the cabinets. Allow only a fleeting fractured pale-mask fragment and the faint suggestion of narrow crimson eye slits to register; one shoulder line may appear uneven. Do not reveal the chest core or full anatomy.
@@ -605,7 +605,7 @@ A hostile creature patrols the perimeter. Akira avoids it rather than fighting. 
 
 - Akira finds a similar partial symbol on an old utility map near a disused transit spur and then on a sealed service door.
 - The map and door marks are leads only; no organization or location purpose is identified.
-- A hostile creature patrols the area. Akira avoids it and does not fight.
+- A Nhalvek patrols the area. Akira avoids it and does not fight.
 - Akira overhears two unidentified figures discussing “the lunar extraction” and a “failed perimeter.” Their identities and exact meanings remain unknown.
 - The figures detect a small noise from Akira's position.
 - An unidentified person catches Akira from behind and delivers the line: “If I wanted you dead, you wouldn't have heard me.”
@@ -618,7 +618,7 @@ A hostile creature patrols the perimeter. Akira avoids it rather than fighting. 
 - [x] Chapter 021 insignia lead carried forward through ordinary comparison.
 - [x] Public-record search remains inconclusive; old utility map provides only a partial match.
 - [x] Sealed door mark is observed, not activated.
-- [x] Hostile creature remains unidentified and is avoided, not fought.
+- [x] Nhalvek remains unidentified and is avoided, not fought.
 - [x] Two figures remain unidentified; overheard phrases are not explained.
 - [x] Unknown person remains unidentified until Chapter 023.
 - [x] Akira remains Stage 0 and injured.
