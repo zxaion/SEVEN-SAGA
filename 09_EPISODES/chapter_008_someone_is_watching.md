@@ -45,7 +45,7 @@ At home, Akira confronts Amaya. She tells him to stop following strangers, empha
 
 **Akira:** approved appearance; school-day revised canonical daily outfit consistent with existing wardrobe references. Calm, attentive, but increasingly unsettled. No heroic combat pose.
 
-**Eryndor Kest (reader-facing identity concealed):** adult human figure at a distance in ordinary dark neutral clothing, matching Chapter 001 Panel 31's adult-sized anonymous silhouette. Keep the face fully unidentifiable through distance, angle, occlusion or shadow. No insignia, weapon, signature accessory or distinctive faction design; do not infer identity or a connection to Chapter 009.
+**Eryndor Kest (reader-facing identity concealed):** adult human figure at a distance in ordinary dark neutral clothing, matching Chapter 001 Panel 31's adult-sized anonymous silhouette. Keep the face fully unidentifiable through distance, angle, occlusion or shadow. No insignia, weapon, signature accessory or distinctive faction design; the reader-facing identity remains concealed until the later encounter.
 
 **Reflections:** use realistic shop glass, parked-car windows, and bus-stop panels. Keep the watcher in plausible reflected positions. No mirror-world effects.
 
