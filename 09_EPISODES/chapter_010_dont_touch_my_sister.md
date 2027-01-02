@@ -8,7 +8,7 @@
 **Outline source:** `08_STORY_ARCS/saga_01_the_broken_moon_detailed_outline.md`  
 **Target:** 50 panels · vertical scroll · English master  
 **Primary locations:** Kurogane apartment / apartment entrance / street outside  
-**Characters:** Akira Kurogane, Amaya Kurogane, unidentified entity  
+**Characters:** Akira Kurogane, Amaya Kurogane, Eryndor Kest (identity concealed in-story)  
 **Relative chronology:** After Chapter 009; exact date and elapsed interval remain OPEN.
 
 ---
