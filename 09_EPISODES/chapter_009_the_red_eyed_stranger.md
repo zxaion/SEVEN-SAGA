@@ -43,7 +43,7 @@ Akira survives through a desperate environmental choice, not a new power or comb
 
 **Akira:** approved identity and revised canonical daily outfit. Keep his movement reactive and imperfect; he is frightened but observant.
 
-**Eryndor Kest:** humanlike silhouette in neutral dark clothing during the approach. Through Panel 20 its eyes look ordinary whenever visible; do not introduce an abnormal iris color or signature eye detail early. The first unnatural red iris appearance is Panel 21. Later red eyes are deep crimson iris pigment, not emitted light. Keep name, species, faction, rank, and motive unresolved.
+**Eryndor Kest:** humanlike silhouette in neutral dark clothing during the approach. Through Panel 20 its eyes look ordinary whenever visible; do not introduce an abnormal iris color or signature eye detail early. The first unnatural red iris appearance is Panel 21. Later red eyes are deep crimson iris pigment, not emitted light. Keep Eryndor's name undisclosed in-story; species, faction, rank, and motive remain unresolved.
 
 **Location:** contemporary public pedestrian arcade with tiled walls, shop glass, ordinary convex security mirror, fire-alarm call point, and sprinkler fixtures. Keep public-safety equipment plausible.
 
