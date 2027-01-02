@@ -25,7 +25,7 @@ Akira survives through a desperate environmental choice, not a new power or comb
 
 - The entity is hostile and supernatural, but its name, species, faction, rank, and motive remain OPEN.
 - Do not confirm it is the same watcher, rooftop silhouette, Chapter 002 phone observer, or Chapter 004 visitor.
-- The repeated sentence is “You must stop following Eryndor Kests.” It reproduces Amaya’s exact warning from Chapter 008. The entity’s source of this information remains unknown; do not explain it.
+- The repeated sentence is “You must stop following strangers.” It reproduces Amaya’s exact warning from Chapter 008. The entity’s source of this information remains unknown; do not explain it.
 - The entity's red eyes and brief facial distortion are the only overt visual anomalies. No gore, body horror, transformation sequence, or full creature reveal.
 - Its movement is exceptionally fast but depicted as a hard motion cut, not teleportation. No portal, spatial fold, or named ability.
 - Akira is physically outmatched. He escapes only because an ordinary fire alarm and sprinkler activation distract the entity and disrupt its sightline amid ordinary reflections and pedestrian movement.
@@ -146,13 +146,13 @@ Akira survives through a desperate environmental choice, not a new power or comb
 ### PANEL 09
 - **Camera:** Medium two-shot.
 - **Visual:** Eryndor Kest (identity concealed in-story) repeats Amaya's earlier warning with the same wording.
-- **Dialogue:** Eryndor Kest (identity concealed in-story): “You must stop following Eryndor Kests.”
+- **Dialogue:** Eryndor Kest (identity concealed in-story): “You must stop following strangers.”
 - **SFX:** —
 - **Image prompt:** Medium two-shot, Eryndor Kest calmly repeats a sentence, Akira watches closely. Japanese manga visual language and Japanese manga character acting; full-color manga illustration with expressive linework and variable-weight ink contours; vertical Webtoon scroll panel composition only. No generated lettering, dialogue, balloons, SFX text, readable UI, logos, or watermark.
 - **Visual execution detail:**
   - **Camera and composition:** Medium two-shot, frontal angle; allow clear eyelines.
   - **Blocking and acting:** Stranger repeats the exact warning with a neutral expression. Akira studies him rather than answering immediately.
-  - **Continuity and QC:** Dialogue must exactly match Amaya’s warning in Chapter 008: “You must stop following Eryndor Kests.” Do not add quotation attribution or explanatory caption.
+  - **Continuity and QC:** Dialogue must exactly match Amaya’s warning in Chapter 008: “You must stop following strangers.” Do not add quotation attribution or explanatory caption.
 
 ### PANEL 10
 - **Camera:** Insert.
@@ -621,7 +621,7 @@ Akira survives through a desperate environmental choice, not a new power or comb
 - [x] Exactly 50 narrative panels remain sequentially numbered 01–50; no panel added, removed, or reordered.
 - [x] P01–P20 keep Eryndor Kest (identity concealed in-story)'s visible eyes ordinary; no abnormal eye color or signature eye feature is revealed before P21.
 - [x] P21 is the first unnatural red-eye reveal; later red iris details remain pigment, not emitted light.
-- [x] P09 exactly repeats Amaya's Chapter 008 warning: “You must stop following Eryndor Kests.”
+- [x] P09 exactly repeats Amaya's Chapter 008 warning: “You must stop following strangers.”
 - [x] P10 shows Akira pressing the phone through the pocket fabric; the device stays concealed and inactive.
 - [x] P35 shows Akira confirming the phone is still inside his pocket; he does not remove it.
 - [x] P45 is the first time Akira removes the phone; P46–P49 preserve phone-in-hand/call continuity.
@@ -663,7 +663,7 @@ This production layer is subordinate to the main script and does not create stor
 
 - [x] Exactly 50 panels, sequential 01–50; panel order and ending are unchanged.
 - [x] P01–P20 show ordinary-looking eyes; P21 is the first unnatural red-eye appearance.
-- [x] P09 uses the exact Chapter 008 sentence: “You must stop following Eryndor Kests.”
+- [x] P09 uses the exact Chapter 008 sentence: “You must stop following strangers.”
 - [x] Phone is concealed in Akira's pocket at P10 and P35; P45 is the first removal.
 - [x] P36–P42 keep Eryndor Kest (identity concealed in-story) motionless at the fully open exit doorway, with no glass barrier between the speaker and Akira.
 - [x] Stranger does not pursue, approach, or leave the threshold in P36–P42.
@@ -1013,7 +1013,7 @@ This production layer is subordinate to the main script and does not create stor
 
 11. **Motion and effects:** No additional effects beyond the exact source action; use NONE where the frame is still.
 
-12. **Dialogue / narration / SFX:** Exact dialogue and speaker order: Eryndor Kest (identity concealed in-story): “You must stop following Eryndor Kests.” Exact SFX/ambience: —. Add lettering in post-production in English; preserve the source wording and speaker labels exactly.
+12. **Dialogue / narration / SFX:** Exact dialogue and speaker order: Eryndor Kest (identity concealed in-story): “You must stop following strangers.” Exact SFX/ambience: —. Add lettering in post-production in English; preserve the source wording and speaker labels exactly.
 
 13. **Image-generation prompt:** Frontal medium two-shot in a quiet arcade. An unidentified Eryndor Kest in neutral dark clothing calmly says the repeated warning to Akira Kurogane, who watches closely without answering. Keep Eryndor Kest (identity concealed in-story)'s face ordinary and non-distinctive with ordinary eyes; do not reveal an unusual eye appearance or signature features. Japanese manga illustration; vertical Webtoon composition; no text. Camera: Medium two-shot.. Eryndor Kest (identity concealed in-story) repeats the warning calmly; Akira studies it and does not answer immediately. Visible: Akira and unidentified Eryndor Kest. Akira approved face/black hair/black eyes and visible canonical outfit; Approved Akira identity reference: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; controlling outfit spec: `04_CHARACTERS/akira_daily_outfit.md`. Stranger neutral expression, ordinary-looking eyes, dark neutral clothing; no identifying detail. Location: Arcade walkway at dusk. Visible props: NONE visible. Background BG-2: Both speakers' eyelines must remain clear in a repeat-warning exchange.. Keep enough arcade context for both faces and positions; Eryndor Kest's eyes remain ordinary. Japanese manga character drawing and visual storytelling; expressive acting and confident variable-weight linework; vertical Webtoon scroll paneling only; full-color manga illustration; one captured instant; no generated dialogue, lettering, balloons, SFX text, readable signage/UI, logo or watermark.
 
@@ -2461,7 +2461,7 @@ This production layer is subordinate to the main script and does not create stor
 **Panel structure:** 50 narrative panels, same order and ending; no panels added, removed or reordered.
 
 ### Staged revision record
-- **P01–P10:** ordinary-looking eyes retained; early Eryndor Kest identity details withheld; P09 now exactly repeats Chapter 008's line, “You must stop following Eryndor Kests.”; P10 shows Akira pressing the phone through the pocket fabric without revealing or removing it.
+- **P01–P10:** ordinary-looking eyes retained; early Eryndor Kest identity details withheld; P09 now exactly repeats Chapter 008's line, “You must stop following strangers.”; P10 shows Akira pressing the phone through the pocket fabric without revealing or removing it.
 - **P11–P20:** ordinary-looking eyes continue; no abnormal eye color or signature eye detail is introduced before P21.
 - **P21–P34:** P21 remains the first unnatural red-eye reveal; the later facial distortion and short-distance movement remain limited and do not create a named ability or teleportation.
 - **P35–P50:** P35 confirms the phone remains pocketed; P36–P42 keep Eryndor Kest (identity concealed in-story) motionless at the fully open exit doorway with no glass barrier, approach or pursuit; P45 is the first phone removal; P46–P49 preserve phone-in-hand/call continuity; P50's city/window ending and off-panel voice remain unchanged.
