@@ -1,4 +1,4 @@
-# CHAPTER 004 — THE UNUSUAL Alaric Voss
+# CHAPTER 004 — THE UNUSUAL VISITOR
 
 **AKIRA OUTFIT LOCK — 2026-12-24:** Every appearance of Akira in this chapter uses the latest owner-approved character sheet and the canonical outfit in `04_CHARACTERS/akira_daily_outfit.md`: predominantly solid-black zip-front hooded jacket (single narrow light stripe on the upper back only), plain white crew-neck T-shirt, loose black cargo joggers with side cargo pockets and narrow blue hanging straps, and black-white-blue high-top sneakers. This replaces all earlier Akira outfit descriptions and all previous casual/homewear defaults in this chapter. Do not use the former broad white jacket panels, blue sleeve patch, low-top shoes, or other superseded designs. Preserve scene actions, poses, camera angles, expressions, props, and backgrounds.
 
@@ -15,7 +15,7 @@
 **Target:** 53 panels · vertical scroll · English master  
 **Primary location:** Kurogane apartment  
 **Relative chronology:** Follows Chapter 003; exact date and elapsed interval remain OPEN  
-**Characters:** Akira Kurogane, Amaya Kurogane, one Alaric Voss  
+**Characters:** Akira Kurogane, Amaya Kurogane, Alaric Voss  
 **Episode-only clue:** Alaric Voss asks for “Miss Amahara.” This is an unexplained form of address, not confirmation of Amaya's legal name, alias, lineage, or faction.
 
 ---
