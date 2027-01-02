@@ -10,7 +10,7 @@
 **Outline source:** `08_STORY_ARCS/saga_01_the_broken_moon_detailed_outline.md`  
 **Target:** 50 panels · vertical scroll · English master  
 **Primary location:** Kurogane apartment building lobby and enclosed street entrance  
-**Characters:** Akira Kurogane, Amaya Kurogane, Cassian Veyr (reader-facing alias: Cassian Veyr (the Envoy)), unidentified intruders  
+**Characters:** Akira Kurogane, Amaya Kurogane, Cassian Veyr (reader-facing alias: the Envoy), unidentified intruders  
 **Relative chronology:** Immediate continuation from Chapter 015. Exact elapsed time remains OPEN.
 
 ## 1. Chapter intent
@@ -45,7 +45,7 @@ As an outside force approaches, the street barrier begins to destabilize. The En
 
 **Amaya:** Preserve silver-lavender hair, violet eyes, star-shaped earrings, and established outfit. She is fatigued; keep her breathing and posture consistent. Her recognition of Tsukuyomi should be unmistakable but controlled.
 
-**Cassian Veyr (reader-facing alias: Cassian Veyr (the Envoy)):** Same immaculate dark formal clothing and composed human-facing design from Chapter 015. No wings, halo, insignia on clothing, or supernatural anatomy.
+**Cassian Veyr (reader-facing alias: the Envoy):** Same immaculate dark formal clothing and composed human-facing design from Chapter 015. No wings, halo, insignia on clothing, or supernatural anatomy.
 
 **Carried record:** A small dark metal or leather-bound identification plate/booklet held by Cassian Veyr (Cassian Veyr (the Envoy)). One brief inset depicts a pale moon above an unfamiliar ancient landscape. Keep it stylized and incomplete; no readable script, map labels, or explanatory text.
 
