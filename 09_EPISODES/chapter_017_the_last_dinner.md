@@ -10,7 +10,7 @@
 **Outline source:** `08_STORY_ARCS/saga_01_the_broken_moon_detailed_outline.md`  
 **Target:** 50 panels · vertical scroll · English master  
 **Primary locations:** Kurogane apartment building, nearby late-night diner, temporary resting room  
-**Characters:** Akira Kurogane, Amaya Kurogane, Cassian Veyr (reader-facing alias: Cassian Veyr (the Envoy); briefly)  
+**Characters:** Akira Kurogane, Amaya Kurogane, Cassian Veyr (reader-facing alias: the Envoy; briefly)  
 **Relative chronology:** Follows Chapter 016. A short interval passes; exact elapsed time remains OPEN.
 
 ## 1. Chapter intent
