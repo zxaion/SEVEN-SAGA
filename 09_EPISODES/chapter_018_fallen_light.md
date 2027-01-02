@@ -22,7 +22,7 @@ Astaroth remains unseen. The presence communicates through a distortion of light
 
 - The chapter follows Chapter 017 and runs concurrently with the siblings' quiet interval.
 - Do not show the full body or face of Astaroth. The presence speaks through distorted light.
-- Astaroth's identity and title as the Fallen Seraph were named by the Envoy in Chapter 016. Do not add biography, origin, motive history, or power-system exposition.
+- Astaroth's identity and title as the Fallen Seraph were named by Cassian Veyr (the Envoy) in Chapter 016. Do not add biography, origin, motive history, or power-system exposition.
 - The Black Seraphim are identified as a faction. Show internal hierarchy and tension only through this scene; do not provide a complete organizational chart, ranks, or faction history.
 - Amaya is reported as the located lunar descendant. Her deeper value remains unexplained.
 - The Moonveil Pendant has not responded. Do not show it activating, glowing, transmitting, or revealing anything.
@@ -503,7 +503,7 @@ Astaroth remains unseen. The presence communicates through a distortion of light
 - The Black Seraphim are shown preparing the extraction in a hidden chamber.
 - A damaged celestial emblem hangs above a dark pool.
 - Astaroth communicates only through a distortion of light and remains physically unseen.
-- A subordinate reports that the lunar descendant has been located and visually confirmed by the Envoy.
+- A subordinate reports that the lunar descendant has been located and visually confirmed by Cassian Veyr (the Envoy).
 - The Moonveil Pendant has not responded.
 - Astaroth asks whether the “other anomaly” has awakened. The subordinate reports that the boy remains unclassified and apparently powerless.
 - Two operatives reveal internal tension: one questions civilian involvement; the other insists that the order is absolute.
@@ -1491,6 +1491,6 @@ Astaroth remains unseen. The presence communicates through a distortion of light
 - The hidden-chamber interlude runs concurrently with the siblings' temporary diner/resting interval. It does not depict the abduction before Chapter 019 and does not insert an early rescue.
 - Astaroth remains physically unseen and communicates through distorted light above the pool. The damaged celestial emblem and broken-halo/fractured-wing silhouette remain suggestive, not biography or explanation.
 - Black Seraphim hierarchy/tension is limited to this scene. The “other anomaly” remains a question; the boy is reported unclassified and apparently powerless. Akira remains Stage 0 and injured.
-- Moonveil Pendant has not responded. Amaya is reported located by the Envoy but no live captive cutaway or location/condition detail is added. Astaroth's command and warning are preserved exactly; motive remains unknown.
+- Moonveil Pendant has not responded. Amaya is reported located by Cassian Veyr (the Envoy) but no live captive cutaway or location/condition detail is added. Astaroth's command and warning are preserved exactly; motive remains unknown.
 - Japanese manga visual language governs illustration; vertical Webtoon paneling only. Do not add comedic reactions to the threatening chamber scene.
 - **Production status:** Artwork, lettering, visual QC and publisher approval remain pending.
