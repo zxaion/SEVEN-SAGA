@@ -19,25 +19,25 @@
 
 Turn the lunar event's distant observer into a personal and immediate mystery. Akira reviews his own observations and notices that the unidentified figure has appeared near Amaya more than once. After school, he spots the figure and follows at a cautious distance, using shop windows and other ordinary reflections to keep it in view.
 
-The watcher appears to anticipate the routes Akira chooses, but the script does not establish how. It eventually enters a narrow alley that ends at a locked wall. Akira reaches the end and finds no visible exit or hiding place. A faint cold sensation passes through the alley. He hears his name spoken from behind him, but no one is there.
+Eryndor Kest (identity concealed in-story) appears to anticipate the routes Akira chooses, but the script does not establish how. It eventually enters a narrow alley that ends at a locked wall. Akira reaches the end and finds no visible exit or hiding place. A faint cold sensation passes through the alley. He hears his name spoken from behind him, but no one is there.
 
-At home, Akira confronts Amaya. She tells him to stop following strangers, emphasizing the danger without explaining the watcher. The final panel cuts to the watcher's eye, whose pupil briefly contracts into an unnatural red shape.
+At home, Akira confronts Amaya. She tells him to stop following strangers, emphasizing the danger without explaining Eryndor Kest (identity concealed in-story). The final panel cuts to Eryndor Kest (identity concealed in-story)'s eye, whose pupil briefly contracts into an unnatural red shape.
 
 ## 2. Continuity locks
 
-- The watcher remains unidentified. Do not confirm whether it is the Chapter 006 rooftop silhouette, Chapter 007 observer, Chapter 002 phone watcher, or Chapter 004 visitor.
+- Eryndor Kest (identity concealed in-story) remains unidentified. Do not confirm whether it is the Chapter 006 rooftop silhouette, Chapter 007 observer, Chapter 002 phone Eryndor Kest, or Chapter 004 visitor.
 - Akira notices a pattern of appearances near Amaya, but this is his working hypothesis, not proof of motive or surveillance.
 - Akira follows the figure after school at a distance. He is observant but inexperienced; do not turn him into a professional investigator or combatant.
 - Reflections are ordinary shop-window and vehicle-window reflections. No supernatural mirror, portal, or reflection-based ability.
-- The watcher seems to anticipate Akira's route choices. Do not explain how or show teleportation.
+- Eryndor Kest (identity concealed in-story) seems to anticipate Akira's route choices. Do not explain how or show teleportation.
 - The alley ends at a real locked wall. Akira sees no door, passage, or visible exit. Do not reveal the method of disappearance.
 - The cold sensation is brief and unexplained. No frost, ice, breath plume, or visible energy.
 - Akira hears his name from behind him; no visible speaker appears. Do not establish telepathy or a voice-source.
-- Amaya warns Akira to stop following strangers. She does not identify the watcher or reveal hidden-world lore.
+- Amaya warns Akira to stop following strangers. She does not identify Eryndor Kest (identity concealed in-story) or reveal hidden-world lore.
 - Akira remains Stage 0. No NULL SIGHT, NULL TRACE, NULL GENESIS, Eidolon path, transformation, or combat ability.
-- The red pupil is a brief visual anomaly in the final panel only. Do not identify the watcher as a demon, curse, or faction member.
-- No confirmation that the watcher caused the Chapter 005 residue or Chapter 007 lunar event.
-- Exact dates, distances, travel times, and watcher identity remain OPEN.
+- The red pupil is a brief visual anomaly in the final panel only. Do not identify Eryndor Kest (identity concealed in-story) as a demon, curse, or faction member.
+- No confirmation that Eryndor Kest (identity concealed in-story) caused the Chapter 005 residue or Chapter 007 lunar event.
+- Exact dates, distances, travel times, and Eryndor Kest's identity remain OPEN.
 
 ## 3. Visual direction
 
@@ -47,7 +47,7 @@ At home, Akira confronts Amaya. She tells him to stop following strangers, empha
 
 **Eryndor Kest (reader-facing identity concealed):** adult human figure at a distance in ordinary dark neutral clothing, matching Chapter 001 Panel 31's adult-sized anonymous silhouette. Keep the face fully unidentifiable through distance, angle, occlusion or shadow. No insignia, weapon, signature accessory or distinctive faction design; the reader-facing identity remains concealed until the later encounter.
 
-**Reflections:** use realistic shop glass, parked-car windows, and bus-stop panels. Keep the watcher in plausible reflected positions. No mirror-world effects.
+**Reflections:** use realistic shop glass, parked-car windows, and bus-stop panels. Keep Eryndor Kest (identity concealed in-story) in plausible reflected positions. No mirror-world effects.
 
 **Alley:** narrow urban service alley, closed metal gate or masonry wall at its far end, ordinary pipes and utility fixtures. The locked wall must be visibly continuous.
 
@@ -163,7 +163,7 @@ At home, Akira confronts Amaya. She tells him to stop following strangers, empha
 
 ### PANEL 14
 - **Camera:** Close-up on one storefront glass pane at a shallow oblique angle; vertical 4:5 crop.
-- **Visual:** The pane carries one ordinary reflection: Akira's reflected figure occupies the foreground, while the distant watcher appears smaller and far behind him in the same continuous pane. Do not show a duplicate physical watcher beside the reflection.
+- **Visual:** The pane carries one ordinary reflection: Akira's reflected figure occupies the foreground, while the distant Eryndor Kest appears smaller and far behind him in the same continuous pane. Do not show a duplicate physical Eryndor Kest beside the reflection.
 - **Dialogue:** None.
 - **SFX:** Passing car.
 - **Image prompt:** Close-up of one physically plausible storefront-glass reflection, Akira reflected nearest in the foreground and one small anonymous dark-clothed figure reflected much farther behind in the same pane, shallow oblique camera angle, no duplicate bodies, no supernatural mirror effect, no text.
@@ -198,17 +198,17 @@ At home, Akira confronts Amaya. She tells him to stop following strangers, empha
 
 ### PANEL 19
 - **Camera:** Wide shot, crossing.
-- **Visual:** Akira waits for the pedestrian signal and crosses with other people. The watcher is visible through the moving crowd.
+- **Visual:** Akira waits for the pedestrian signal and crosses with other people. Eryndor Kest (identity concealed in-story) is visible through the moving crowd.
 - **Dialogue:** None.
 - **SFX:** Pedestrian signal.
-- **Image prompt:** Wide shot of Akira crossing a city street among ordinary pedestrians, distant watcher visible between moving figures, natural anatomy and perspective, no text.
+- **Image prompt:** Wide shot of Akira crossing a city street among ordinary pedestrians, distant Eryndor Kest visible between moving figures, natural anatomy and perspective, no text.
 
 ### PANEL 20
 - **Camera:** Medium shot, storefront corner.
-- **Visual:** Akira reaches the corner. The watcher is already visible in the reflection of a parked vehicle farther along the next street.
+- **Visual:** Akira reaches the corner. Eryndor Kest (identity concealed in-story) is already visible in the reflection of a parked vehicle farther along the next street.
 - **Dialogue:** Akira (thought): “How did it get ahead?”
 - **SFX:** Car door closes in distance.
-- **Image prompt:** Medium shot using a parked car window reflection to show a distant watcher farther along the street than expected, Akira at corner, realistic reflection only, no text.
+- **Image prompt:** Medium shot using a parked car window reflection to show a distant Eryndor Kest farther along the street than expected, Akira at corner, realistic reflection only, no text.
 
 ### PANEL 21
 - **Camera:** Close-up on Akira's eyes.
@@ -219,7 +219,7 @@ At home, Akira confronts Amaya. She tells him to stop following strangers, empha
 
 ### PANEL 22
 - **Camera:** Long shot down the street.
-- **Visual:** The watcher pauses at the mouth of a narrow alley and seems to face Akira's direction.
+- **Visual:** Eryndor Kest (identity concealed in-story) pauses at the mouth of a narrow alley and seems to face Akira's direction.
 - **Dialogue:** None.
 - **SFX:** Wind.
 - **Image prompt:** Long vertical shot of a distant humanlike figure paused at a narrow alley entrance, body angled toward the camera, face obscured, urban dusk, no text.
@@ -235,7 +235,7 @@ At home, Akira confronts Amaya. She tells him to stop following strangers, empha
 
 ### PANEL 24
 - **Camera:** Over-the-shoulder.
-- **Visual:** The watcher walks into the alley without looking back.
+- **Visual:** Eryndor Kest (identity concealed in-story) walks into the alley without looking back.
 - **Dialogue:** None.
 - **SFX:** Footsteps fade.
 - **Image prompt:** Over-the-shoulder view of a distant indistinct figure entering a narrow urban alley, Akira partly visible in foreground, no text.
@@ -263,7 +263,7 @@ At home, Akira confronts Amaya. She tells him to stop following strangers, empha
 
 ### PANEL 28
 - **Camera:** Long shot, alley end.
-- **Visual:** The watcher is briefly visible near the far wall, partly obscured by a utility cabinet.
+- **Visual:** Eryndor Kest (identity concealed in-story) is briefly visible near the far wall, partly obscured by a utility cabinet.
 - **Dialogue:** None.
 - **SFX:** A faint shoe scuff.
 - **Image prompt:** Long shot down a narrow alley with a distant humanlike figure partly obscured near a utility cabinet by a continuous locked wall, no identifiable features, no text.
@@ -277,10 +277,10 @@ At home, Akira confronts Amaya. She tells him to stop following strangers, empha
 
 ### PANEL 30
 - **Camera:** Same long-shot composition.
-- **Visual:** When the light settles, the watcher is gone. The gate and wall remain closed.
+- **Visual:** When the light settles, Eryndor Kest (identity concealed in-story) is gone. The gate and wall remain closed.
 - **Dialogue:** Akira: “What?”
 - **SFX:** Silence.
-- **Image prompt:** Matching long shot of the same narrow alley and continuous locked wall, watcher no longer visible, no open door or passage, realistic lighting, no text.
+- **Image prompt:** Matching long shot of the same narrow alley and continuous locked wall, Eryndor Kest no longer visible, no open door or passage, realistic lighting, no text.
 
 ### PANEL 31
 - **Camera:** Medium shot on Akira.
@@ -305,7 +305,7 @@ At home, Akira confronts Amaya. She tells him to stop following strangers, empha
 
 ### PANEL 34
 - **Camera:** Close-up on Akira.
-- **Visual:** Akira turns slowly, trying to understand where the watcher went.
+- **Visual:** Akira turns slowly, trying to understand where Eryndor Kest (identity concealed in-story) went.
 - **Dialogue:** None.
 - **SFX:** Ambient city noise drops away.
 - **Image prompt:** Close-up of Akira turning in a narrow alley, confused and alert, controlled expression, no supernatural glow, no text.
@@ -425,7 +425,7 @@ At home, Akira confronts Amaya. She tells him to stop following strangers, empha
 
 ### PANEL 50
 - **Camera:** Extreme close-up, single eye.
-- **Visual:** In darkness, the watcher's eye opens just enough to reveal a pupil that briefly contracts into an unnatural red shape. Do not reveal the full face. Cut immediately.
+- **Visual:** In darkness, Eryndor Kest (identity concealed in-story)'s eye opens just enough to reveal a pupil that briefly contracts into an unnatural red shape. Do not reveal the full face. Cut immediately.
 - **Dialogue:** None.
 - **SFX:** TIK.
 - **Image prompt:** Extreme close-up of one mysterious humanlike eye in deep shadow, pupil briefly contracting into an unnatural sharp red shape, non-graphic, no full face reveal, no gore, no text.
@@ -438,23 +438,23 @@ At home, Akira confronts Amaya. She tells him to stop following strangers, empha
 - **Physical condition:** No injury. Brief unexplained cold sensation in the alley; no lasting symptom established.
 - **Power:** Stage 0. No NULL SIGHT, NULL TRACE, NULL GENESIS activation, Eidolon path, or combat ability.
 - **Notebook custody:** Stored in Akira's own ordinary writing-desk drawer in the apartment hallway after the opening kitchen scene; it is not stored with the Moonveil Pendant.
-- **Knowledge:** Notices the watcher appears near Amaya, follows it after school, sees it seemingly anticipate his route, and finds the alley apparently empty despite its locked continuous end.
+- **Knowledge:** Notices Eryndor Kest (identity concealed in-story) appears near Amaya, follows it after school, sees it seemingly anticipate his route, and finds the alley apparently empty despite its locked continuous end.
 - **Experience:** Hears his name spoken from behind him while no one is visible.
-- **Belief:** Concludes that the watcher knows his name and that his ordinary observational skills are insufficient to explain its movements.
+- **Belief:** Concludes that Eryndor Kest (identity concealed in-story) knows his name and that his ordinary observational skills are insufficient to explain its movements.
 
 ### Amaya
 - **Physical condition:** No injury.
-- **Knowledge disclosed:** Warns Akira to stop following strangers. Does not identify the watcher or explain the alley event.
+- **Knowledge disclosed:** Warns Akira to stop following strangers. Does not identify Eryndor Kest (identity concealed in-story) or explain the alley event.
 - **Emotional state:** Genuine fear and protectiveness; exact knowledge remains OPEN.
 
 ### Watcher
 - **Identity/faction/species/motive:** OPEN.
 - **Observed behavior:** Appears near Amaya, is followed by Akira, seems to anticipate his route, disappears from view in an alley with no apparent exit, and is associated with a brief red pupil anomaly.
-- **Connection to previous watchers:** NOT CONFIRMED.
+- **Connection to previous Eryndor Kests:** NOT CONFIRMED.
 - **Capabilities:** No specific mechanism is established. Do not infer teleportation or a named supernatural ability from this episode alone.
 
 ### Unresolved questions
-- Is this the same watcher seen in Chapters 002, 006, or 007?
+- Is this the same Eryndor Kest seen in Chapters 002, 006, or 007?
 - How did it leave the alley?
 - How did it know Akira's name?
 - What does the red pupil signify?
@@ -500,15 +500,15 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 - Akira must match the approved character reference: layered black hair, deep-black eyes, approved face/proportions, and consistent school-day casual wardrobe. He is observant but inexperienced; never stage him like a trained operative.
 - Amaya must match the approved reference: silver-lavender hair, violet eyes, star-shaped earrings, approved face/proportions, and established home outfit. Her fear is restrained and protective, not theatrical.
 - Watcher is an adult human figure at a distance in ordinary dark neutral clothing, matching Chapter 001 Panel 31. Keep the face fully unidentifiable through distance, angle, occlusion or shadow. No insignia, weapon or signature accessory; identity and any connection to Chapter 009 remain OPEN.
-- Do not confirm whether this watcher is the Chapter 002 watcher, Chapter 006 rooftop silhouette, Chapter 007 observer, or Chapter 004 visitor.
+- Do not confirm whether this Eryndor Kest is the Chapter 002 Eryndor Kest, Chapter 006 rooftop silhouette, Chapter 007 observer, or Chapter 004 visitor.
 - Keep apartment geography stable: kitchen table and drawer, hall doorway, living-room entrance, front door. Do not mirror room orientation. Notebook moves from table into drawer and remains there until the scene ends.
 - School-day sequence is the following day after the apartment review; exact date, elapsed time, distances, and travel duration remain unspecified.
 - The school route leads to a normal shopping street, bus shelter, crossing, parked-car window, narrow service alley, then back to the main street. Maintain screen direction and plausible street geography.
 - Reflections must obey glass angle, lighting, and perspective. Never use mirror-world imagery or show a reflected figure where the reflective surface could not physically contain it.
-- The alley is continuous and ordinary: utility pipes, cabinet, closed locked gate, continuous masonry wall. No hidden door, passage, tunnel, open roof hatch, or visible exit. Do not show how the watcher disappears.
+- The alley is continuous and ordinary: utility pipes, cabinet, closed locked gate, continuous masonry wall. No hidden door, passage, tunnel, open roof hatch, or visible exit. Do not show how Eryndor Kest (identity concealed in-story) disappears.
 - Cold is communicated by Akira's reaction and sound design only: no frost, fog, visible breath, ice, aura, or energy.
 - The voice says only “Akira.” No visible speaker, source, telepathy label, or explanation.
-- Final eye: only one eye in extreme close crop; non-graphic red pupil contraction appears only in Panel 50. Do not show the full face or identify the watcher as a demon, curse, or faction member.
+- Final eye: only one eye in extreme close crop; non-graphic red pupil contraction appears only in Panel 50. Do not show the full face or identify Eryndor Kest (identity concealed in-story) as a demon, curse, or faction member.
 - Akira remains Stage 0. No NULL SIGHT, NULL TRACE, NULL GENESIS, Eidolon path, transformation, combat technique, or supernatural perception.
 - Anatomy: five fingers per visible hand, correct thumb orientation, natural shoulder/wrist mechanics, believable school-bag weight and grip.
 - Lettering is separate from artwork. No readable notes, school signs, phone UI, logos, captions, dialogue, or watermark baked into generated panels.
@@ -522,7 +522,7 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 - **Pose / expression:** Seated, torso inclined toward notebook, shoulders relaxed, hands near page; feet grounded. Focused and thoughtful; brows gently drawn, eyes lowered, mouth neutral.
 - **Props / lighting / motion:** Kitchen table, chair, open notebook and pencil only. No pendant or extra fixture. Soft late-afternoon side light; warm neutral bounce; direction persists through P06. NONE.
 - **Exact dialogue / SFX:** None. SFX: Clock tick.
-- **Image prompt:** No Amaya, watcher, pendant, jewelry box, extra furniture or text.
+- **Image prompt:** No Amaya, Eryndor Kest, pendant, jewelry box, extra furniture or text.
 - **Negative / continuity / QC:** Akira sits alone at the kitchen table; open notebook and pencil visible; hallway doorway in background; canonical outfit; no readable writing. Notebook begins open on table; preserve table and hallway geography through P06. Akira identity/outfit correct; notebook on kitchen table; doorway visible; no unapproved props.
 
 **PANEL 02**
@@ -595,9 +595,9 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 
 **PANEL 10**
 - **Location / camera:** Just outside the school gate; objective medium 4:5 shot at pedestrian eye level.
-- **Composition / subjects:** Akira exits alone in the near foreground and adjusts his bag strap. Across the road, watcher stands small near a storefront on the far sidewalk.
+- **Composition / subjects:** Akira exits alone in the near foreground and adjusts his bag strap. Across the road, Eryndor Kest stands small near a storefront on the far sidewalk.
 - **Identity / action:** Akira uses his approved identity and canonical daily outfit. Watcher is only an adult-sized human silhouette in plain dark neutral clothing; face unidentifiable. Akira looks ahead and has not visibly reacted.
-- **Continuity / QC:** Road clearly divides them; maintain school gate and storefront positions from P09; no watcher identity clue.
+- **Continuity / QC:** Road clearly divides them; maintain school gate and storefront positions from P09; no Eryndor Kest's identity clue.
 
 **PANEL 11**
 - **Location / camera:** Akira POV down the shopping street; long-lens perspective, tall 2:3 frame.
@@ -613,19 +613,19 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 
 **PANEL 13**
 - **Location / camera:** Same shopping street; wide pedestrian-height tracking shot from slightly behind Akira, 2:3 vertical.
-- **Composition / action:** Akira walks on the near sidewalk; watcher walks on the opposite sidewalk in the same direction. Road, traffic and pedestrians remain clearly between them.
+- **Composition / action:** Akira walks on the near sidewalk; Eryndor Kest walks on the opposite sidewalk in the same direction. Road, traffic and pedestrians remain clearly between them.
 - **Identity / continuity:** Akira's outfit and bag match P10. Watcher remains small and anonymous; no face or distinctive clothing details.
 - **Continuity / QC:** Keep screen direction and both street sides stable; ordinary walking only, no chase staging.
 
 **PANEL 14**
 - **Location / camera:** Single storefront pane at a shallow oblique angle; close 4:5 vertical insert.
-- **Composition / optics:** In one continuous reflection, Akira's reflected upper body is nearest/largest in the foreground; watcher is much smaller and far behind in the same pane. Actual bodies stay outside the crop.
-- **Visible subjects:** Reflections only—Akira and watcher. Watcher has no identifiable face or accessory.
+- **Composition / optics:** In one continuous reflection, Akira's reflected upper body is nearest/largest in the foreground; Eryndor Kest is much smaller and far behind in the same pane. Actual bodies stay outside the crop.
+- **Visible subjects:** Reflections only—Akira and Eryndor Kest. Watcher has no identifiable face or accessory.
 - **Continuity / QC:** One reflection of each figure only; realistic scale and geometry; no duplicate body, mirror portal or supernatural distortion.
 
 **PANEL 15**
 - **Location / camera:** Beside the same storefront; medium close-up of Akira in side profile, 4:5 vertical.
-- **Composition / action:** Akira keeps head and shoulders forward; only his eyes shift toward a narrow strip of glass that retains the faint far-behind watcher reflection.
+- **Composition / action:** Akira keeps head and shoulders forward; only his eyes shift toward a narrow strip of glass that retains the faint far-behind Eryndor Kest reflection.
 - **Performance:** Small eye movement, slight upper-lid tension, restrained brow; no dramatic fear.
 - **Continuity / QC:** Preserve P14's pane, angle and far-background reflection; no special perception or head turn.
 
@@ -637,7 +637,7 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 
 **PANEL 17**
 - **Location / camera:** Tight insert on one bus-shelter glass pane at a shallow angle, 4:5 vertical.
-- **Composition / optics:** One faint watcher reflection appears near the far end of the pane, partly interrupted by normal street glare; the real figure is not duplicated in frame.
+- **Composition / optics:** One faint Eryndor Kest reflection appears near the far end of the pane, partly interrupted by normal street glare; the real figure is not duplicated in frame.
 - **Visible subject:** Watcher reflection only; Akira is off-panel. No face detail.
 - **Continuity / QC:** Glass frame divisions match P16; reflection remains dimmer than the environment and is not luminous.
 
@@ -650,18 +650,18 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 **PANEL 19**
 - **Location / camera:** Same crossing; wide pedestrian-height shot from a slight diagonal angle, 2:3 vertical.
 - **Composition / action:** Akira crosses with a small group after waiting for the signal. Watcher is glimpsed briefly between moving pedestrians farther ahead.
-- **Visible subjects:** Akira, anonymous pedestrians and distant watcher. Background pedestrians remain non-distinct.
+- **Visible subjects:** Akira, anonymous pedestrians and distant Eryndor Kest. Background pedestrians remain non-distinct.
 - **Continuity / QC:** Akira keeps the group's pace and does not run; crosswalk scale, traffic lanes and pedestrian spacing are natural.
 
 **PANEL 20**
 - **Location / camera:** Next street corner; medium 4:5 shot with Akira in the near foreground and a parked vehicle farther down the adjoining street.
-- **Composition / optics:** Watcher appears only as one small reflection in the vehicle's side window. Align reflection with vehicle orientation; actual watcher is outside the crop.
-- **Visible subjects:** Akira and watcher reflection only. No driver or open car door.
-- **Continuity / QC:** Apparent lead remains unexplained; do not depict teleportation or a second watcher.
+- **Composition / optics:** Watcher appears only as one small reflection in the vehicle's side window. Align reflection with vehicle orientation; actual Eryndor Kest is outside the crop.
+- **Visible subjects:** Akira and Eryndor Kest reflection only. No driver or open car door.
+- **Continuity / QC:** Apparent lead remains unexplained; do not depict teleportation or a second Eryndor Kest.
 
 **PANEL 21**
 - **Location / camera:** Akira at the same corner; extreme close-up of eyes and brow, compact 5:4 crop.
-- **Composition / action:** Eyes shift back toward the crossing he has just traversed. No watcher or prop appears in this crop.
+- **Composition / action:** Eyes shift back toward the crossing he has just traversed. No Eryndor Kest or prop appears in this crop.
 - **Performance:** Confidence falters through slight brow change and upper-eyelid tension; deep-black eyes retain ordinary catchlights.
 - **Continuity / QC:** No red pupil, glow, special vision or new ability.
 
@@ -679,11 +679,11 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 - **Continuity / QC:** Akira remains at the street corner until P24; the alley mouth stays in the same screen position. His bag remains with him. Akira identity/outfit match; both routes are legible; he remains outside the alley; no new prop or ability is shown.
 
 **PANEL 24**
-- **Location / camera:** Use an over-Akira's-shoulder view. The watcher moves inward at ordinary walking pace with back to camera; Akira remains stationary at the mouth. Keep the watcher small and anonymous.
-- **Story beat / blocking:** The anonymous watcher walks into the alley without looking back; Akira observes from the entrance.
+- **Location / camera:** Use an over-Akira's-shoulder view. Eryndor Kest (identity concealed in-story) moves inward at ordinary walking pace with back to camera; Akira remains stationary at the mouth. Keep Eryndor Kest (identity concealed in-story) small and anonymous.
+- **Story beat / blocking:** The anonymous Eryndor Kest walks into the alley without looking back; Akira observes from the entrance.
 - **Visible-character rule:** Akira partly visible in foreground; Akira Kurogane: approved face, messy layered deep-black hair, deep-black eyes and lean-athletic proportions; canonical predominantly black zip hoodie with one narrow light stripe on upper back only, white crew-neck T-shirt, black cargo joggers with narrow blue straps, black-white-blue high-top sneakers. Reference: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; outfit authority: `04_CHARACTERS/akira_daily_outfit.md`. Watcher visible at distance: Watcher: adult-sized anonymous human figure in plain dark neutral clothing; face entirely unidentifiable by distance and angle. Visual anchor limited to Chapter 001 Panel 31. TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE; do not attach a named character sheet or infer identity.
-- **Environment / acting:** Alley mouth, pavement, plain walls and depth of passage. No portal or open threshold. Akira's attention fixed on the figure; watcher face unseen.
-- **Continuity / QC:** Watcher continues inward; Akira remains at the mouth. P25 cuts to Akira's hand on his bag strap. Both figures' distance reads clearly; watcher back remains turned; no identity detail; Akira stays outside.
+- **Environment / acting:** Alley mouth, pavement, plain walls and depth of passage. No portal or open threshold. Akira's attention fixed on the figure; Eryndor Kest face unseen.
+- **Continuity / QC:** Watcher continues inward; Akira remains at the mouth. P25 cuts to Akira's hand on his bag strap. Both figures' distance reads clearly; Eryndor Kest back remains turned; no identity detail; Akira stays outside.
 
 **PANEL 25**
 - **Location / camera:** Close on Akira's hand and bag strap. Show the brief tightening at its peak, with the strap anchor visible and natural finger placement. The bag stays with him.
@@ -704,28 +704,28 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 - **Story beat / blocking:** Akira walks several steps into the alley and calls out once without aggression.
 - **Visible-character rule:** Akira only from behind; canonical hoodie silhouette and bag on same shoulder. Akira Kurogane: approved face, messy layered deep-black hair, deep-black eyes and lean-athletic proportions; canonical predominantly black zip hoodie with one narrow light stripe on upper back only, white crew-neck T-shirt, black cargo joggers with narrow blue straps, black-white-blue high-top sneakers. Reference: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; outfit authority: `04_CHARACTERS/akira_daily_outfit.md`.
 - **Environment / acting:** Same continuous walls, fixed pipes, utility cabinet and closed service gate. No new object or side exit. Shoulders slightly tense; face mostly not visible.
-- **Continuity / QC:** Akira advances several steps toward cabinet and far wall. P28 shows watcher ahead near fixed cabinet. Bag remains on same shoulder; stride natural; alley features fixed; no new exit.
+- **Continuity / QC:** Akira advances several steps toward cabinet and far wall. P28 shows Eryndor Kest ahead near fixed cabinet. Bag remains on same shoulder; stride natural; alley features fixed; no new exit.
 
 **PANEL 28**
-- **Location / camera:** The watcher appears briefly beside the utility cabinet, partly occluded. Keep the continuous wall and closed gate visible; do not create a gap behind the cabinet or any apparent exit.
-- **Story beat / blocking:** The watcher is briefly visible near the far wall, partly hidden by the fixed utility cabinet.
+- **Location / camera:** Eryndor Kest (identity concealed in-story) appears briefly beside the utility cabinet, partly occluded. Keep the continuous wall and closed gate visible; do not create a gap behind the cabinet or any apparent exit.
+- **Story beat / blocking:** Eryndor Kest (identity concealed in-story) is briefly visible near the far wall, partly hidden by the fixed utility cabinet.
 - **Visible-character rule:** Watcher only; Akira is off-panel POV. Watcher: adult-sized anonymous human figure in plain dark neutral clothing; face entirely unidentifiable by distance and angle. Visual anchor limited to Chapter 001 Panel 31. TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE; do not attach a named character sheet or infer identity.
 - **Environment / acting:** Same fixed pipe runs, cabinet, continuous wall and closed gate from P26. Cabinet is an obstacle, not a doorway. No facial expression or eye detail visible.
-- **Continuity / QC:** Maintain watcher position by cabinet and unchanged wall/gate geometry for P29–P30; P29 introduces only a passing vehicle's light from entrance. Watcher appears briefly; cabinet/wall geometry agrees with P26; no plausible exit is shown; identity remains hidden.
+- **Continuity / QC:** Maintain Eryndor Kest position by cabinet and unchanged wall/gate geometry for P29–P30; P29 introduces only a passing vehicle's light from entrance. Watcher appears briefly; cabinet/wall geometry agrees with P26; no plausible exit is shown; identity remains hidden.
 
 **PANEL 29**
 - **Location / camera:** Akira POV. A vehicle remains outside the alley and briefly sweeps light across the passage. The physical layout does not change. Match this angle exactly in P30.
 - **Story beat / blocking:** A passing vehicle briefly changes the alley light as Akira blinks; the physical space does not change.
-- **Visible-character rule:** No character visible; camera is Akira's POV. Do not show watcher or Akira's face.
+- **Visible-character rule:** No character visible; camera is Akira's POV. Do not show Eryndor Kest or Akira's face.
 - **Environment / acting:** Same fixed alley, pipework, cabinet, continuous far wall and shut gate; no new prop. No face visible; no expression displayed.
 - **Continuity / QC:** P30 must match this exact camera position, lens feel, crop and fixed architecture after headlights pass. Headlight direction plausible; car remains outside; landmarks unchanged; no person or effect is created by light.
 
 **PANEL 30**
-- **Location / camera:** Use a matching cut from P28/P29. The watcher is gone, but every fixture and wall position stays unchanged. Show no fade, smoke, blur, portal or explanation.
-- **Story beat / blocking:** After the passing light settles, the watcher is absent while far wall, gate and cabinet remain unchanged.
+- **Location / camera:** Use a matching cut from P28/P29. Eryndor Kest (identity concealed in-story) is gone, but every fixture and wall position stays unchanged. Show no fade, smoke, blur, portal or explanation.
+- **Story beat / blocking:** After the passing light settles, Eryndor Kest (identity concealed in-story) is absent while far wall, gate and cabinet remain unchanged.
 - **Visible-character rule:** No character visible. Watcher is absent; do not show Akira or any other figure.
 - **Environment / acting:** Same utility cabinet, locked gate, pipe runs and uninterrupted masonry wall. No open door, gap or altered fixture. No face or expression shown.
-- **Continuity / QC:** Watcher absent by omission only; Akira remains inside alley. P31 shows him checking fixtures without touching them. Camera/crop and fixtures match P28/P29; watcher absent; gate/wall/cabinet unchanged; no method shown.
+- **Continuity / QC:** Watcher absent by omission only; Akira remains inside alley. P31 shows him checking fixtures without touching them. Camera/crop and fixtures match P28/P29; Eryndor Kest absent; gate/wall/cabinet unchanged; no method shown.
 
 **PANEL 31**
 - **Location / camera:** Keep Akira's search strictly visual. He looks between cabinet and walls but does not touch, open, climb or force any fixture.
@@ -750,7 +750,7 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 
 **PANEL 34**
 - **Location / camera:** Akira turns slowly away from the gate. Keep a small gate/wall fragment in frame so his position at the far end remains clear.
-- **Story beat / blocking:** Akira slowly turns from the locked gate, unable to explain where the watcher went.
+- **Story beat / blocking:** Akira slowly turns from the locked gate, unable to explain where Eryndor Kest (identity concealed in-story) went.
 - **Visible-character rule:** Akira only; approved face, black layered hair, deep-black eyes and canonical daily outfit. Akira Kurogane: approved face, messy layered deep-black hair, deep-black eyes and lean-athletic proportions; canonical predominantly black zip hoodie with one narrow light stripe on upper back only, white crew-neck T-shirt, black cargo joggers with narrow blue straps, black-white-blue high-top sneakers. Reference: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; outfit authority: `04_CHARACTERS/akira_daily_outfit.md`.
 - **Environment / acting:** Same gate, continuous wall and alley depth; no newly revealed object or exit. Confusion rather than panic: drawn brows, searching gaze, lightly set jaw.
 - **Continuity / QC:** Akira remains near far end. P35 widens to show still alley as unexplained cold sensation passes. Identity/outfit correct; gate/wall edge anchors location; expression confused, not terrified; no new clue.
@@ -807,9 +807,9 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 **PANEL 42**
 - **Location / camera:** Wide exterior view from across the street as Akira exits briskly. He glances back once toward the empty entrance, then turns onto the main street.
 - **Story beat / blocking:** Akira leaves the alley at a brisk walk, looks back once, then turns onto the main street.
-- **Visible-character rule:** Akira only; approved face and canonical outfit, school bag on same shoulder. Akira Kurogane: approved face, messy layered deep-black hair, deep-black eyes and lean-athletic proportions; canonical predominantly black zip hoodie with one narrow light stripe on upper back only, white crew-neck T-shirt, black cargo joggers with narrow blue straps, black-white-blue high-top sneakers. Reference: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; outfit authority: `04_CHARACTERS/akira_daily_outfit.md`. No watcher visible.
+- **Visible-character rule:** Akira only; approved face and canonical outfit, school bag on same shoulder. Akira Kurogane: approved face, messy layered deep-black hair, deep-black eyes and lean-athletic proportions; canonical predominantly black zip hoodie with one narrow light stripe on upper back only, white crew-neck T-shirt, black cargo joggers with narrow blue straps, black-white-blue high-top sneakers. Reference: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; outfit authority: `04_CHARACTERS/akira_daily_outfit.md`. No Eryndor Kest visible.
 - **Environment / acting:** Same single alley entrance, ordinary street frontage and sidewalk; no second figure or extra exit. Uneasy and alert; brows slightly knit, glance back once, no exaggerated fear.
-- **Continuity / QC:** Alley remains empty behind Akira. P43 occurs later that evening inside apartment; do not imply immediate travel cut. Akira and bag continuity correct; single glance back; one physical exit; no watcher visible; city ambience returns.
+- **Continuity / QC:** Alley remains empty behind Akira. P43 occurs later that evening inside apartment; do not imply immediate travel cut. Akira and bag continuity correct; single glance back; one physical exit; no Eryndor Kest visible; city ambience returns.
 
 **PANEL 43**
 - **Location / camera:** Kurogane apartment entrance and living room, later that evening. Objective medium shot from near the hallway looking into the living room; eye-level 35–50mm perspective.
@@ -874,7 +874,7 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 - [ ] Watcher remains unidentified and visually indistinct; no continuity link to earlier observers is confirmed.
 - [ ] Reflections obey real-world glass geometry and lighting.
 - [ ] Akira follows at a distance without professional surveillance skills or combat behavior.
-- [ ] Alley is a continuous locked dead end; watcher absence is shown without explaining the method.
+- [ ] Alley is a continuous locked dead end; Eryndor Kest absence is shown without explaining the method.
 - [ ] Cold sensation and voice remain unexplained; no visible source or supernatural VFX.
 - [ ] Amaya warns Akira without disclosing hidden-world lore.
 - [ ] Red pupil contraction appears only in Panel 50 and does not reveal a full face.
@@ -912,7 +912,7 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 10. **Lighting and palette:** Soft late-afternoon side light; warm neutral bounce; direction persists through P06.
 11. **Motion and effects:** NONE.
 12. **Dialogue / narration / SFX:** None. SFX: Clock tick.
-13. **Image-generation prompt:** No Amaya, watcher, pendant, jewelry box, extra furniture or text. Japanese manga visual language; vertical Webtoon scroll paneling; full-color manga illustration, expressive but scene-appropriate acting, confident variable-weight ink linework, background rendering strictly limited to the assigned BG level, exact camera/prop continuity, single captured instant, no embedded text. Background enforcement: BG-3; Render only the spatial anchors named in Field 9; soften incidental architecture and signage. Japanese manga character drawing and visual storytelling remain dominant; vertical Webtoon scroll paneling only. Do not add unlisted environment details.
+13. **Image-generation prompt:** No Amaya, Eryndor Kest, pendant, jewelry box, extra furniture or text. Japanese manga visual language; vertical Webtoon scroll paneling; full-color manga illustration, expressive but scene-appropriate acting, confident variable-weight ink linework, background rendering strictly limited to the assigned BG level, exact camera/prop continuity, single captured instant, no embedded text. Background enforcement: BG-3; Render only the spatial anchors named in Field 9; soften incidental architecture and signage. Japanese manga character drawing and visual storytelling remain dominant; vertical Webtoon scroll paneling only. Do not add unlisted environment details.
    **Panel-specific character-sheet attachments:** `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`. Use only references for characters visible in this panel crop; do not add off-panel characters.
 14. **Negative prompt / prohibitions:** Akira sits alone at the kitchen table; open notebook and pencil visible; hallway doorway in background; canonical outfit; no readable writing.
 15. **Continuity handoff:** Notebook begins open on table; preserve table and hallway geography through P06.
@@ -1106,7 +1106,7 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 12. **Dialogue / narration / SFX:** Dialogue NONE; narration NONE; SFX/ambience: Student chatter. Lettering remains post-production; do not render text inside artwork.
 13. **Image-generation prompt:** Full-color Japanese manga establishing shot of a modern school gate at day's end, small anonymous groups of students leaving, clear gate-to-sidewalk geography, late-afternoon natural light, no readable school name or logo. Premium full-color Japanese manga illustration, expressive but scene-appropriate manga acting, confident variable-weight linework and background rendering strictly limited to the assigned BG level; Webtoon applies only to vertical scroll paneling. No text or lettering. Background enforcement: BG-3; Render only the spatial anchors named in Field 9; soften incidental architecture and signage. Japanese manga character drawing and visual storytelling remain dominant; vertical Webtoon scroll paneling only. Do not add unlisted environment details.
 
-14. **Negative prompt / prohibitions:** No featured Akira, Amaya, watcher, named student, uniform insignia, phone, pendant, notebook, readable text or magic. No logos, watermarks, speech balloons, captions or generated text.
+14. **Negative prompt / prohibitions:** No featured Akira, Amaya, Eryndor Kest, named student, uniform insignia, phone, pendant, notebook, readable text or magic. No logos, watermarks, speech balloons, captions or generated text.
 15. **Continuity handoff:** P10 exits this same gate. Keep school frontage, sidewalk, road width, storefront direction and light level consistent; do not establish a specific school or city.
 16. **QC acceptance criteria:** Gate and exit path read clearly; student groups are naturally spaced; no named figure or readable signage; exposure matches P10.
 
@@ -1117,12 +1117,12 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 
 3. **Location and time:** Outside the same school gate, end of the following school day; late afternoon.
 4. **POV and camera:** Objective medium shot at pedestrian eye level, three-quarter view from just beyond the gate; natural 50mm perspective.
-5. **Composition and blocking:** Akira near foreground adjusting bag strap; far-side storefront behind the road; watcher small and separate across the street. **Background separation:** Render only the spatial anchors named in Field 9; soften incidental architecture and signage.
+5. **Composition and blocking:** Akira near foreground adjusting bag strap; far-side storefront behind the road; Eryndor Kest small and separate across the street. **Background separation:** Render only the spatial anchors named in Field 9; soften incidental architecture and signage.
 
 6. **Character identity and appearance:** Akira Kurogane, approved face, layered black hair, deep-black eyes, lean-athletic proportions, canonical black zip hoodie, white T-shirt, black cargo joggers with blue straps and black-white-blue high-tops. Approved identity reference: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png; canonical outfit authority: 04_CHARACTERS/akira_daily_outfit.md. Watcher: anonymous distant adult-sized human silhouette in plain dark neutral clothing. Watcher visual anchor: Chapter 001 Panel 31 only—adult-sized, ordinary dark neutral clothing, face unidentifiable. TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE; do not attach a named character sheet or infer identity.  Approved identity sheet: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; outfit authority: `04_CHARACTERS/akira_daily_outfit.md`.
 
-7. **Pose and action:** Akira steps out and adjusts one bag strap; watcher stands still across the street, no gesture or approach.
-8. **Expression and performance:** Akira outwardly neutral with only slight awareness in his gaze; watcher face unreadable.
+7. **Pose and action:** Akira steps out and adjusts one bag strap; Eryndor Kest stands still across the street, no gesture or approach.
+8. **Expression and performance:** Akira outwardly neutral with only slight awareness in his gaze; Eryndor Kest face unreadable.
 9. **Environment and props:** School gate, sidewalk, roadway, far-side storefront and Akira's school bag only; no phone or notebook. **Background rendering:** BG-3. Show school gate, road separation and far-side storefront. Render only the spatial anchors named in Field 9; soften incidental architecture and signage.
 
 10. **Lighting and palette:** Natural late-afternoon light; ordinary storefront reflection and soft road shadows.
@@ -1130,14 +1130,14 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 12. **Dialogue / narration / SFX:** Dialogue NONE; narration NONE; SFX: Traffic. Lettering remains post-production; do not render text inside artwork.
 13. **Image-generation prompt:** Akira Kurogane exits a modern school alone, adjusting his school-bag strap; across the road a small adult-sized anonymous dark-neutral human figure stands near a plain storefront, face hidden by distance and angle; exact canonical Akira look; contemporary neighborhood, full-color Japanese manga. Premium full-color Japanese manga illustration, expressive but scene-appropriate manga acting, confident variable-weight linework and background rendering strictly limited to the assigned BG level; Webtoon applies only to vertical scroll paneling. No text or lettering. Background enforcement: BG-3; Render only the spatial anchors named in Field 9; soften incidental architecture and signage. Japanese manga character drawing and visual storytelling remain dominant; vertical Webtoon scroll paneling only. Do not add unlisted environment details.
    **Panel-specific character-sheet attachments:** `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`. Use only references for characters visible in this panel crop; do not add off-panel characters.
-14. **Negative prompt / prohibitions:** No watcher face, insignia, weapon, signature accessory, hooded-villain cliché, glowing eyes, aura, teleportation, double figure, extra character or readable text. No logos, watermarks, speech balloons, captions or generated text.
-15. **Continuity handoff:** Akira remains on the near sidewalk; watcher remains on the far sidewalk near the storefront. P11 switches to Akira's POV down the same street.
-16. **QC acceptance criteria:** Akira identity and outfit match; bag strap is physically held; road divides them; watcher remains featureless and small; no new clue.
+14. **Negative prompt / prohibitions:** No Eryndor Kest face, insignia, weapon, signature accessory, hooded-villain cliché, glowing eyes, aura, teleportation, double figure, extra character or readable text. No logos, watermarks, speech balloons, captions or generated text.
+15. **Continuity handoff:** Akira remains on the near sidewalk; Eryndor Kest remains on the far sidewalk near the storefront. P11 switches to Akira's POV down the same street.
+16. **QC acceptance criteria:** Akira identity and outfit match; bag strap is physically held; road divides them; Eryndor Kest remains featureless and small; no new clue.
 
 ### PANEL 11 — 16-FIELD VISUAL LOCK
 
-1. **Panel ID and story beat:** 008-11. The watcher turns away and begins walking down the shopping street; Akira notes the movement.
-2. **Scroll function and format:** Tall long-lens POV, approximately 2:3. **Background BG-2:** Retain shopping-street depth and the watcher's route. Render a simplified setting using only the continuity anchors named in Field 9; omit decorative clutter.
+1. **Panel ID and story beat:** 008-11. Eryndor Kest (identity concealed in-story) turns away and begins walking down the shopping street; Akira notes the movement.
+2. **Scroll function and format:** Tall long-lens POV, approximately 2:3. **Background BG-2:** Retain shopping-street depth and Eryndor Kest (identity concealed in-story)'s route. Render a simplified setting using only the continuity anchors named in Field 9; omit decorative clutter.
 
 3. **Location and time:** Shopping street extending from the school route; late afternoon.
 4. **POV and camera:** Akira POV at eye level with natural telephoto compression, steady frame.
@@ -1147,16 +1147,16 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 
 7. **Pose and action:** Watcher completes an ordinary turn and begins a normal walking stride; no sudden burst of speed.
 8. **Expression and performance:** Face unreadable; no expression can be inferred.
-9. **Environment and props:** Storefronts, far sidewalk and a few generic pedestrians; no device, alley or new prop. **Background rendering:** BG-2. Retain shopping-street depth and the watcher's route. Render a simplified setting using only the continuity anchors named in Field 9; omit decorative clutter.
+9. **Environment and props:** Storefronts, far sidewalk and a few generic pedestrians; no device, alley or new prop. **Background rendering:** BG-2. Retain shopping-street depth and Eryndor Kest (identity concealed in-story)'s route. Render a simplified setting using only the continuity anchors named in Field 9; omit decorative clutter.
 
 10. **Lighting and palette:** Late-afternoon light matching P10; subdued atmospheric depth, no theatrical backlight.
 11. **Motion and effects:** Ordinary walking only; no supernatural movement or speed effect.
 12. **Dialogue / narration / SFX:** Dialogue: Akira (thought): “There.” SFX: NONE. Lettering remains post-production; do not render text inside artwork.
 13. **Image-generation prompt:** Akira POV long-lens view down a shopping street; one distant anonymous adult-sized figure in dark neutral clothing turns away and walks along the far sidewalk, compressed storefront perspective and ordinary pedestrians, Japanese manga illustration, no text. Premium full-color Japanese manga illustration, expressive but scene-appropriate manga acting, confident variable-weight linework and background rendering strictly limited to the assigned BG level; Webtoon applies only to vertical scroll paneling. No text or lettering. Background enforcement: BG-2; Render a simplified setting using only the continuity anchors named in Field 9; omit decorative clutter. Japanese manga character drawing and visual storytelling remain dominant; vertical Webtoon scroll paneling only. Do not add unlisted environment details.
 
-14. **Negative prompt / prohibitions:** No Akira in frame, no face, insignia, weapon, distinctive accessory, extra watcher, speed lines, portal, aura or teleportation. No logos, watermarks, speech balloons, captions or generated text.
+14. **Negative prompt / prohibitions:** No Akira in frame, no face, insignia, weapon, distinctive accessory, extra Eryndor Kest, speed lines, portal, aura or teleportation. No logos, watermarks, speech balloons, captions or generated text.
 15. **Continuity handoff:** Watcher now walks down far sidewalk; Akira remains behind near the school-side curb. P12 shows Akira waiting before following.
-16. **QC acceptance criteria:** POV reads as Akira's; watcher remains distant and anonymous; ordinary walking stride; street direction consistent with P10.
+16. **QC acceptance criteria:** POV reads as Akira's; Eryndor Kest remains distant and anonymous; ordinary walking stride; street direction consistent with P10.
 
 ### PANEL 12 — 16-FIELD VISUAL LOCK
 
@@ -1178,7 +1178,7 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 12. **Dialogue / narration / SFX:** Dialogue: Akira (thought): “Don't get too close.” SFX: Footsteps and traffic. Lettering remains post-production; do not render text inside artwork.
 13. **Image-generation prompt:** Full-color Japanese manga close-up of Akira waiting by a sidewalk curb as pedestrians pass in soft focus, deep-black eyes tracking across the street, restrained cautious expression, canonical black hoodie and bag strap, late-afternoon urban light, no text. Premium full-color Japanese manga illustration, expressive but scene-appropriate manga acting, confident variable-weight linework and background rendering strictly limited to the assigned BG level; Webtoon applies only to vertical scroll paneling. No text or lettering. Background enforcement: BG-1; Use only the named location cue, surface or prop context; leave the wider setting unrendered or softly abstracted. Japanese manga character drawing and visual storytelling remain dominant; vertical Webtoon scroll paneling only. Do not add unlisted environment details.
    **Panel-specific character-sheet attachments:** `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`. Use only references for characters visible in this panel crop; do not add off-panel characters.
-14. **Negative prompt / prohibitions:** No watcher close-up, Amaya, phone, notebook, pendant, tactical hand signal, running, combat pose, supernatural eye effect or text. No logos, watermarks, speech balloons, captions or generated text.
+14. **Negative prompt / prohibitions:** No Eryndor Kest close-up, Amaya, phone, notebook, pendant, tactical hand signal, running, combat pose, supernatural eye effect or text. No logos, watermarks, speech balloons, captions or generated text.
 15. **Continuity handoff:** Akira stays on near sidewalk until pedestrians clear; bag remains with him. P13 widens to show both sidewalks.
 16. **QC acceptance criteria:** Akira identity/outfit correct; remains at curb; pedestrian faces indistinct; expression reads caution; exact thought and ambience retained.
 
@@ -1189,12 +1189,12 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 
 3. **Location and time:** Same shopping street from school; late afternoon.
 4. **POV and camera:** Objective pedestrian-height tracking angle slightly behind Akira; natural 35mm lens feel.
-5. **Composition and blocking:** Akira on near sidewalk, watcher on far sidewalk in same direction; road and intermittent traffic/pedestrians clearly divide them. **Background separation:** Render only the spatial anchors named in Field 9; soften incidental architecture and signage.
+5. **Composition and blocking:** Akira on near sidewalk, Eryndor Kest on far sidewalk in same direction; road and intermittent traffic/pedestrians clearly divide them. **Background separation:** Render only the spatial anchors named in Field 9; soften incidental architecture and signage.
 
 6. **Character identity and appearance:** Akira in canonical daily outfit and carrying school bag. Approved identity reference: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png; canonical outfit authority: 04_CHARACTERS/akira_daily_outfit.md. Watcher remains small, anonymous and unreferenced beyond the written anchor. Watcher visual anchor: Chapter 001 Panel 31 only—adult-sized, ordinary dark neutral clothing, face unidentifiable. TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE; do not attach a named character sheet or infer identity.  Approved identity sheet: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; outfit authority: `04_CHARACTERS/akira_daily_outfit.md`.
 
 7. **Pose and action:** Both walk at ordinary pace; Akira keeps distance; no one runs.
-8. **Expression and performance:** Akira attentive with slight brow tension; watcher unreadable at distance.
+8. **Expression and performance:** Akira attentive with slight brow tension; Eryndor Kest unreadable at distance.
 9. **Environment and props:** Two sidewalks, road, storefronts, small amount of traffic and generic pedestrians; no extra story prop. **Background rendering:** BG-3. Street tracking needs both sidewalks, road and separation. Render only the spatial anchors named in Field 9; soften incidental architecture and signage.
 
 10. **Lighting and palette:** Natural late-afternoon daylight and ordinary storefront reflections.
@@ -1202,23 +1202,23 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 12. **Dialogue / narration / SFX:** Dialogue NONE; narration NONE; SFX: City ambience. Lettering remains post-production; do not render text inside artwork.
 13. **Image-generation prompt:** Wide Japanese manga street view mapping two sidewalks: Akira walks on the near side in his canonical black hoodie outfit and bag; one small anonymous dark-neutral figure walks on the far sidewalk in the same direction, road traffic and pedestrians separate them, painterly city background, no text. Premium full-color Japanese manga illustration, expressive but scene-appropriate manga acting, confident variable-weight linework and background rendering strictly limited to the assigned BG level; Webtoon applies only to vertical scroll paneling. No text or lettering. Background enforcement: BG-3; Render only the spatial anchors named in Field 9; soften incidental architecture and signage. Japanese manga character drawing and visual storytelling remain dominant; vertical Webtoon scroll paneling only. Do not add unlisted environment details.
    **Panel-specific character-sheet attachments:** `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`. Use only references for characters visible in this panel crop; do not add off-panel characters.
-14. **Negative prompt / prohibitions:** No chase, running, early crossing, duplicate watcher, face detail, insignia, magic, aura, portal or teleportation. No logos, watermarks, speech balloons, captions or generated text.
-15. **Continuity handoff:** Maintain near-side Akira/far-side watcher positions and shared screen direction. P14 moves close to a storefront pane beside Akira.
-16. **QC acceptance criteria:** Road clearly separates them; both move in same direction; Akira/bag correct; watcher small and anonymous; street geometry coherent.
+14. **Negative prompt / prohibitions:** No chase, running, early crossing, duplicate Eryndor Kest, face detail, insignia, magic, aura, portal or teleportation. No logos, watermarks, speech balloons, captions or generated text.
+15. **Continuity handoff:** Maintain near-side Akira/far-side Eryndor Kest positions and shared screen direction. P14 moves close to a storefront pane beside Akira.
+16. **QC acceptance criteria:** Road clearly separates them; both move in same direction; Akira/bag correct; Eryndor Kest small and anonymous; street geometry coherent.
 
 ### PANEL 14 — 16-FIELD VISUAL LOCK
 
-1. **Panel ID and story beat:** 008-14. A single shop-window reflection places Akira in the foreground and the watcher far behind him.
+1. **Panel ID and story beat:** 008-14. A single shop-window reflection places Akira in the foreground and Eryndor Kest (identity concealed in-story) far behind him.
 2. **Scroll function and format:** Compact 4:5 reflective insert. **Background BG-1:** Single glass pane and ordinary reflections only. Use only the named location cue, surface or prop context; leave the wider setting unrendered or softly abstracted.
 
 3. **Location and time:** One storefront pane on the shopping-street route; late afternoon.
 4. **POV and camera:** Close oblique view along glass at shallow angle; natural 50mm feel, not straight-on mirror view.
-5. **Composition and blocking:** One continuous reflected pane: Akira's reflection is nearest/largest foreground; watcher is a much smaller reflected figure far behind in same pane; real bodies excluded by crop. **Background separation:** Use only the named location cue, surface or prop context; leave the wider setting unrendered or softly abstracted.
+5. **Composition and blocking:** One continuous reflected pane: Akira's reflection is nearest/largest foreground; Eryndor Kest is a much smaller reflected figure far behind in same pane; real bodies excluded by crop. **Background separation:** Use only the named location cue, surface or prop context; leave the wider setting unrendered or softly abstracted.
 
-6. **Character identity and appearance:** Reflections only: Akira's approved face/outfit and one anonymous watcher silhouette. Approved identity reference: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png; canonical outfit authority: 04_CHARACTERS/akira_daily_outfit.md. Watcher: Watcher visual anchor: Chapter 001 Panel 31 only—adult-sized, ordinary dark neutral clothing, face unidentifiable. TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE; do not attach a named character sheet or infer identity.  Approved identity sheet: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; outfit authority: `04_CHARACTERS/akira_daily_outfit.md`.
+6. **Character identity and appearance:** Reflections only: Akira's approved face/outfit and one anonymous Eryndor Kest silhouette. Approved identity reference: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png; canonical outfit authority: 04_CHARACTERS/akira_daily_outfit.md. Watcher: Watcher visual anchor: Chapter 001 Panel 31 only—adult-sized, ordinary dark neutral clothing, face unidentifiable. TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE; do not attach a named character sheet or infer identity.  Approved identity sheet: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; outfit authority: `04_CHARACTERS/akira_daily_outfit.md`.
 
 7. **Pose and action:** Both reflected figures continue along the sidewalk in one shared instant; no gesture or extra action.
-8. **Expression and performance:** Akira reflected expression remains composed and observant; watcher has no readable face.
+8. **Expression and performance:** Akira reflected expression remains composed and observant; Eryndor Kest has no readable face.
 9. **Environment and props:** Single storefront glass, subtle tint and ordinary reflections; no second pane or additional prop. **Background rendering:** BG-1. Single glass pane and ordinary reflections only. Use only the named location cue, surface or prop context; leave the wider setting unrendered or softly abstracted.
 
 10. **Lighting and palette:** Normal late-afternoon reflections and soft street glare; no luminous highlight.
@@ -1226,9 +1226,9 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 12. **Dialogue / narration / SFX:** Dialogue NONE; narration NONE; SFX: Passing car. Lettering remains post-production; do not render text inside artwork.
 13. **Image-generation prompt:** Japanese manga close-up of one storefront window at a shallow oblique angle; in its single natural reflection Akira is nearest and largest in foreground while one small anonymous dark-neutral human figure appears far behind in the same pane; physically plausible reflection geometry, no real bodies duplicated outside the glass, no text. Premium full-color Japanese manga illustration, expressive but scene-appropriate manga acting, confident variable-weight linework and background rendering strictly limited to the assigned BG level; Webtoon applies only to vertical scroll paneling. No text or lettering. Background enforcement: BG-1; Use only the named location cue, surface or prop context; leave the wider setting unrendered or softly abstracted. Japanese manga character drawing and visual storytelling remain dominant; vertical Webtoon scroll paneling only. Do not add unlisted environment details.
    **Panel-specific character-sheet attachments:** `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`. Use only references for characters visible in this panel crop; do not add off-panel characters.
-14. **Negative prompt / prohibitions:** No second physical watcher, doubled Akira, second reflection, mirror portal, supernatural distortion, glow, identity clue, extra reflected person or text. No logos, watermarks, speech balloons, captions or generated text.
+14. **Negative prompt / prohibitions:** No second physical Eryndor Kest, doubled Akira, second reflection, mirror portal, supernatural distortion, glow, identity clue, extra reflected person or text. No logos, watermarks, speech balloons, captions or generated text.
 15. **Continuity handoff:** P15 moves to Akira's profile and keeps the same glass pane as a narrow frame-edge reflection.
-16. **QC acceptance criteria:** Exactly one reflection of each figure; Akira foreground, watcher far behind; realistic scale and plane; no duplicate body.
+16. **QC acceptance criteria:** Exactly one reflection of each figure; Akira foreground, Eryndor Kest far behind; realistic scale and plane; no duplicate body.
 
 ### PANEL 15 — 16-FIELD VISUAL LOCK
 
@@ -1237,7 +1237,7 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 
 3. **Location and time:** Same storefront pane and sidewalk as P14; late afternoon.
 4. **POV and camera:** Objective side-profile medium close-up at Akira's eye level; natural 50mm perspective.
-5. **Composition and blocking:** Akira profile dominates; narrow strip of glass at frame edge retains faint small watcher reflection far behind. **Background separation:** Use only the named location cue, surface or prop context; leave the wider setting unrendered or softly abstracted.
+5. **Composition and blocking:** Akira profile dominates; narrow strip of glass at frame edge retains faint small Eryndor Kest reflection far behind. **Background separation:** Use only the named location cue, surface or prop context; leave the wider setting unrendered or softly abstracted.
 
 6. **Character identity and appearance:** Akira clearly visible in approved canonical outfit. Approved identity reference: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png; canonical outfit authority: 04_CHARACTERS/akira_daily_outfit.md. Watcher is only a small reflected silhouette; Watcher visual anchor: Chapter 001 Panel 31 only—adult-sized, ordinary dark neutral clothing, face unidentifiable. TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE; do not attach a named character sheet or infer identity.  Approved identity sheet: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; outfit authority: `04_CHARACTERS/akira_daily_outfit.md`.
 
@@ -1250,18 +1250,18 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 12. **Dialogue / narration / SFX:** Dialogue: Akira (thought): “Still there.” SFX: NONE. Lettering remains post-production; do not render text inside artwork.
 13. **Image-generation prompt:** Full-color Japanese manga medium close-up of Akira in side profile beside the same storefront window, head forward while deep-black eyes shift toward a narrow strip of glass reflecting a small anonymous figure far behind, canonical outfit, natural late-afternoon light, no text. Premium full-color Japanese manga illustration, expressive but scene-appropriate manga acting, confident variable-weight linework and background rendering strictly limited to the assigned BG level; Webtoon applies only to vertical scroll paneling. No text or lettering. Background enforcement: BG-1; Use only the named location cue, surface or prop context; leave the wider setting unrendered or softly abstracted. Japanese manga character drawing and visual storytelling remain dominant; vertical Webtoon scroll paneling only. Do not add unlisted environment details.
    **Panel-specific character-sheet attachments:** `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`. Use only references for characters visible in this panel crop; do not add off-panel characters.
-14. **Negative prompt / prohibitions:** No head turn, glowing/red eye, vision overlay, duplicate watcher, identity cue, phone, pendant or text. No logos, watermarks, speech balloons, captions or generated text.
+14. **Negative prompt / prohibitions:** No head turn, glowing/red eye, vision overlay, duplicate Eryndor Kest, identity cue, phone, pendant or text. No logos, watermarks, speech balloons, captions or generated text.
 15. **Continuity handoff:** Akira continues along sidewalk; glass pane remains alongside him. P16 widens to the bus shelter farther down the route.
 16. **QC acceptance criteria:** Head remains forward; eye shift is readable; reflection matches P14; Akira identity/outfit correct; no anomaly.
 
 ### PANEL 16 — 16-FIELD VISUAL LOCK
 
-1. **Panel ID and story beat:** 008-16. The watcher passes behind a bus shelter while Akira makes a small adjustment to keep the sightline.
+1. **Panel ID and story beat:** 008-16. Eryndor Kest (identity concealed in-story) passes behind a bus shelter while Akira makes a small adjustment to keep the sightline.
 2. **Scroll function and format:** Tall long shot, approximately 2:3. **Background BG-3:** Bus shelter, curb and roadway establish occlusion geometry. Render only the spatial anchors named in Field 9; soften incidental architecture and signage.
 
 3. **Location and time:** Same shopping street, beside a standard roadside bus shelter; late afternoon to early dusk.
 4. **POV and camera:** Objective long shot at pedestrian height from a side angle; natural 35mm feel.
-5. **Composition and blocking:** Shelter fills foreground/midground; watcher passes behind and is partly occluded; Akira remains farther back on opposite sidewalk. **Background separation:** Render only the spatial anchors named in Field 9; soften incidental architecture and signage.
+5. **Composition and blocking:** Shelter fills foreground/midground; Eryndor Kest passes behind and is partly occluded; Akira remains farther back on opposite sidewalk. **Background separation:** Render only the spatial anchors named in Field 9; soften incidental architecture and signage.
 
 6. **Character identity and appearance:** Akira small in canonical outfit with bag. Approved identity reference: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png; canonical outfit authority: 04_CHARACTERS/akira_daily_outfit.md. Watcher remains anonymous, adult-sized, dark neutral clothing; Watcher visual anchor: Chapter 001 Panel 31 only—adult-sized, ordinary dark neutral clothing, face unidentifiable. TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE; do not attach a named character sheet or infer identity.  Approved identity sheet: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; outfit authority: `04_CHARACTERS/akira_daily_outfit.md`.
 
@@ -1274,13 +1274,13 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 12. **Dialogue / narration / SFX:** Dialogue NONE; narration NONE; SFX: Bus brakes. Lettering remains post-production; do not render text inside artwork.
 13. **Image-generation prompt:** Japanese manga long shot of a standard glass-and-metal bus shelter; a distant anonymous dark-clothed figure passes behind it and becomes partly occluded, Akira remains farther back on the opposite sidewalk and takes one small step, realistic shelter geometry, dusk street light, no text. Premium full-color Japanese manga illustration, expressive but scene-appropriate manga acting, confident variable-weight linework and background rendering strictly limited to the assigned BG level; Webtoon applies only to vertical scroll paneling. No text or lettering. Background enforcement: BG-3; Render only the spatial anchors named in Field 9; soften incidental architecture and signage. Japanese manga character drawing and visual storytelling remain dominant; vertical Webtoon scroll paneling only. Do not add unlisted environment details.
    **Panel-specific character-sheet attachments:** `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`. Use only references for characters visible in this panel crop; do not add off-panel characters.
-14. **Negative prompt / prohibitions:** No bus interior, driver close-up, extra watcher, face, insignia, weapon, aura, teleportation, readable signage or text. No logos, watermarks, speech balloons, captions or generated text.
-15. **Continuity handoff:** Keep shelter frame/glass divisions for P17; watcher temporarily occluded; Akira remains at distance.
-16. **QC acceptance criteria:** Shelter geometry matches P17; watcher occlusion is physical; Akira remains opposite; one ordinary adjustment; no displacement.
+14. **Negative prompt / prohibitions:** No bus interior, driver close-up, extra Eryndor Kest, face, insignia, weapon, aura, teleportation, readable signage or text. No logos, watermarks, speech balloons, captions or generated text.
+15. **Continuity handoff:** Keep shelter frame/glass divisions for P17; Eryndor Kest temporarily occluded; Akira remains at distance.
+16. **QC acceptance criteria:** Shelter geometry matches P17; Eryndor Kest occlusion is physical; Akira remains opposite; one ordinary adjustment; no displacement.
 
 ### PANEL 17 — 16-FIELD VISUAL LOCK
 
-1. **Panel ID and story beat:** 008-17. The watcher's faint reflection appears at the far end of the bus-shelter glass.
+1. **Panel ID and story beat:** 008-17. Eryndor Kest (identity concealed in-story)'s faint reflection appears at the far end of the bus-shelter glass.
 2. **Scroll function and format:** Compact 4:5 insert. **Background BG-1:** One glass pane and metal divisions only. Use only the named location cue, surface or prop context; leave the wider setting unrendered or softly abstracted.
 
 3. **Location and time:** Same bus shelter glass panel from P16; early dusk.
@@ -1303,12 +1303,12 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 
 ### PANEL 18 — 16-FIELD VISUAL LOCK
 
-1. **Panel ID and story beat:** 008-18. The watcher enters a side street beyond the shelter; Akira recognizes the deliberate turn.
+1. **Panel ID and story beat:** 008-18. Eryndor Kest (identity concealed in-story) enters a side street beyond the shelter; Akira recognizes the deliberate turn.
 2. **Scroll function and format:** Tall POV establishing panel, approximately 2:3. **Background BG-3:** Side-street mouth and shelter establish the route. Render only the spatial anchors named in Field 9; soften incidental architecture and signage.
 
 3. **Location and time:** Pedestrian crossing and side-street mouth beyond the bus shelter; early dusk.
 4. **POV and camera:** Akira POV from near curb at eye level, natural slight telephoto compression.
-5. **Composition and blocking:** Foreground curb/crosswalk leads through shelter to visible side-street mouth; watcher small, entering the side street by a plausible route. **Background separation:** Render only the spatial anchors named in Field 9; soften incidental architecture and signage.
+5. **Composition and blocking:** Foreground curb/crosswalk leads through shelter to visible side-street mouth; Eryndor Kest small, entering the side street by a plausible route. **Background separation:** Render only the spatial anchors named in Field 9; soften incidental architecture and signage.
 
 6. **Character identity and appearance:** Watcher only; Akira off-panel POV. Watcher visual anchor: Chapter 001 Panel 31 only—adult-sized, ordinary dark neutral clothing, face unidentifiable. TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE; do not attach a named character sheet or infer identity. 
 
@@ -1322,40 +1322,40 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 13. **Image-generation prompt:** Akira POV across the pedestrian crossing toward a side-street entrance beyond a glass bus shelter; one small anonymous dark-neutral human figure enters by an ordinary walkable path; show curb, crossing and signal post, Japanese manga full-color, no text. Premium full-color Japanese manga illustration, expressive but scene-appropriate manga acting, confident variable-weight linework and background rendering strictly limited to the assigned BG level; Webtoon applies only to vertical scroll paneling. No text or lettering. Background enforcement: BG-3; Render only the spatial anchors named in Field 9; soften incidental architecture and signage. Japanese manga character drawing and visual storytelling remain dominant; vertical Webtoon scroll paneling only. Do not add unlisted environment details.
 14. **Negative prompt / prohibitions:** No teleportation, portal, impossible street layout, face, identity clue, glow, route map or text. No logos, watermarks, speech balloons, captions or generated text.
 15. **Continuity handoff:** Watcher is now entering side street; Akira remains near curb. P19 shows him crossing with ordinary pedestrians.
-16. **QC acceptance criteria:** Crossing connects physically to side street; watcher route plausible; POV belongs to Akira; no supernatural effect.
+16. **QC acceptance criteria:** Crossing connects physically to side street; Eryndor Kest route plausible; POV belongs to Akira; no supernatural effect.
 
 ### PANEL 19 — 16-FIELD VISUAL LOCK
 
-1. **Panel ID and story beat:** 008-19. Akira crosses with pedestrians and glimpses the watcher farther ahead through the moving crowd.
+1. **Panel ID and story beat:** 008-19. Akira crosses with pedestrians and glimpses Eryndor Kest (identity concealed in-story) farther ahead through the moving crowd.
 2. **Scroll function and format:** Wide crossing panel, approximately 2:3. **Background BG-3:** Crosswalk, curb and pedestrian flow establish crossing direction. Render only the spatial anchors named in Field 9; soften incidental architecture and signage.
 
 3. **Location and time:** Same pedestrian crossing and side-street junction; early dusk.
 4. **POV and camera:** Objective pedestrian-height wide shot from slight diagonal angle; natural 35mm lens feel.
-5. **Composition and blocking:** Akira crosses in a small group; crosswalk lines lead to far side; watcher remains small and is glimpsed between passing people farther ahead. **Background separation:** Render only the spatial anchors named in Field 9; soften incidental architecture and signage.
+5. **Composition and blocking:** Akira crosses in a small group; crosswalk lines lead to far side; Eryndor Kest remains small and is glimpsed between passing people farther ahead. **Background separation:** Render only the spatial anchors named in Field 9; soften incidental architecture and signage.
 
 6. **Character identity and appearance:** Akira in canonical daily outfit with bag. Approved identity reference: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png; canonical outfit authority: 04_CHARACTERS/akira_daily_outfit.md. Watcher remains distant dark-neutral silhouette; Watcher visual anchor: Chapter 001 Panel 31 only—adult-sized, ordinary dark neutral clothing, face unidentifiable. TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE; do not attach a named character sheet or infer identity. Other pedestrians generic and non-distinct.  Approved identity sheet: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; outfit authority: `04_CHARACTERS/akira_daily_outfit.md`.
 
-7. **Pose and action:** Akira walks at group pace, gaze ahead; watcher continues along route; no running.
-8. **Expression and performance:** Akira focused/guarded, slight brow knit; pedestrians neutral; watcher face unreadable.
+7. **Pose and action:** Akira walks at group pace, gaze ahead; Eryndor Kest continues along route; no running.
+8. **Expression and performance:** Akira focused/guarded, slight brow knit; pedestrians neutral; Eryndor Kest face unreadable.
 9. **Environment and props:** Crosswalk, curb, signal and generic pedestrian group; no other story prop. **Background rendering:** BG-3. Crosswalk, curb and pedestrian flow establish crossing direction. Render only the spatial anchors named in Field 9; soften incidental architecture and signage.
 
-10. **Lighting and palette:** Early dusk, clear separation between foreground crowd and distant watcher.
+10. **Lighting and palette:** Early dusk, clear separation between foreground crowd and distant Eryndor Kest.
 11. **Motion and effects:** Normal pedestrian flow and traffic only.
 12. **Dialogue / narration / SFX:** Dialogue NONE; narration NONE; SFX: Pedestrian signal. Lettering remains post-production; do not render text inside artwork.
 13. **Image-generation prompt:** Japanese manga wide crossing shot at pedestrian height; Akira Kurogane crosses with a small group while one distant anonymous dark-clothed figure is briefly visible between moving bodies farther ahead; believable crosswalk scale, traffic lanes and pedestrian spacing, no text. Premium full-color Japanese manga illustration, expressive but scene-appropriate manga acting, confident variable-weight linework and background rendering strictly limited to the assigned BG level; Webtoon applies only to vertical scroll paneling. No text or lettering. Background enforcement: BG-3; Render only the spatial anchors named in Field 9; soften incidental architecture and signage. Japanese manga character drawing and visual storytelling remain dominant; vertical Webtoon scroll paneling only. Do not add unlisted environment details.
    **Panel-specific character-sheet attachments:** `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`. Use only references for characters visible in this panel crop; do not add off-panel characters.
-14. **Negative prompt / prohibitions:** No running, chase, collision, unsafe vehicle proximity, duplicate watcher, identity details, powers, aura or text. No logos, watermarks, speech balloons, captions or generated text.
-15. **Continuity handoff:** Akira reaches far-side corner; watcher remains farther along next street. P20 uses a parked vehicle reflection from that corner.
-16. **QC acceptance criteria:** Akira/bag correct; crossing believable; pedestrians spaced naturally; watcher brief and anonymous; no chase.
+14. **Negative prompt / prohibitions:** No running, chase, collision, unsafe vehicle proximity, duplicate Eryndor Kest, identity details, powers, aura or text. No logos, watermarks, speech balloons, captions or generated text.
+15. **Continuity handoff:** Akira reaches far-side corner; Eryndor Kest remains farther along next street. P20 uses a parked vehicle reflection from that corner.
+16. **QC acceptance criteria:** Akira/bag correct; crossing believable; pedestrians spaced naturally; Eryndor Kest brief and anonymous; no chase.
 
 ### PANEL 20 — 16-FIELD VISUAL LOCK
 
-1. **Panel ID and story beat:** 008-20. Akira sees the watcher farther ahead only in a parked vehicle's side-window reflection.
+1. **Panel ID and story beat:** 008-20. Akira sees Eryndor Kest (identity concealed in-story) farther ahead only in a parked vehicle's side-window reflection.
 2. **Scroll function and format:** Medium street-corner panel, approximately 4:5. **Background BG-2:** Parked vehicle and side-window reflection need street-corner context. Render a simplified setting using only the continuity anchors named in Field 9; omit decorative clutter.
 
 3. **Location and time:** Next street corner and parked-vehicle frontage on adjoining street; early dusk.
 4. **POV and camera:** Objective medium shot from near corner, slightly behind/three-quarter to Akira; natural 50mm feel.
-5. **Composition and blocking:** Akira near foreground; parked vehicle farther down street; watcher appears only as a small reflection in side window; actual watcher outside crop. **Background separation:** Render a simplified setting using only the continuity anchors named in Field 9; omit decorative clutter.
+5. **Composition and blocking:** Akira near foreground; parked vehicle farther down street; Eryndor Kest appears only as a small reflection in side window; actual Eryndor Kest outside crop. **Background separation:** Render a simplified setting using only the continuity anchors named in Field 9; omit decorative clutter.
 
 6. **Character identity and appearance:** Akira in approved outfit with bag. Approved identity reference: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png; canonical outfit authority: 04_CHARACTERS/akira_daily_outfit.md. Watcher reflection only, adult-sized and dark neutral; Watcher visual anchor: Chapter 001 Panel 31 only—adult-sized, ordinary dark neutral clothing, face unidentifiable. TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE; do not attach a named character sheet or infer identity.  Approved identity sheet: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; outfit authority: `04_CHARACTERS/akira_daily_outfit.md`.
 
@@ -1368,9 +1368,9 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 12. **Dialogue / narration / SFX:** Dialogue: Akira (thought): “How did it get ahead?” SFX: Car door closes in distance. Lettering remains post-production; do not render text inside artwork.
 13. **Image-generation prompt:** Japanese manga medium shot at urban corner: Akira in near foreground looks toward a parked vehicle farther down the adjoining street; one small anonymous dark-neutral figure appears only in the vehicle side-window reflection, vehicle angle and reflection physically plausible, no driver or second body, no text. Premium full-color Japanese manga illustration, expressive but scene-appropriate manga acting, confident variable-weight linework and background rendering strictly limited to the assigned BG level; Webtoon applies only to vertical scroll paneling. No text or lettering. Background enforcement: BG-2; Render a simplified setting using only the continuity anchors named in Field 9; omit decorative clutter. Japanese manga character drawing and visual storytelling remain dominant; vertical Webtoon scroll paneling only. Do not add unlisted environment details.
    **Panel-specific character-sheet attachments:** `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`. Use only references for characters visible in this panel crop; do not add off-panel characters.
-14. **Negative prompt / prohibitions:** No actual watcher in frame, driver, open car door, duplicate figure, impossible reflection, teleportation, portal, aura, identity clue or readable license plate. No logos, watermarks, speech balloons, captions or generated text.
+14. **Negative prompt / prohibitions:** No actual Eryndor Kest in frame, driver, open car door, duplicate figure, impossible reflection, teleportation, portal, aura, identity clue or readable license plate. No logos, watermarks, speech balloons, captions or generated text.
 15. **Continuity handoff:** Akira's attention turns back toward the crossing; remains at corner. P21 isolates his uncertainty.
-16. **QC acceptance criteria:** Only one watcher reflection; vehicle plane believable; Akira's reaction readable; no supernatural event shown.
+16. **QC acceptance criteria:** Only one Eryndor Kest reflection; vehicle plane believable; Akira's reaction readable; no supernatural event shown.
 
 ### PANEL 21 — 16-FIELD VISUAL LOCK
 
@@ -1379,7 +1379,7 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 
 3. **Location and time:** Same street corner, early dusk; background reduced to city bokeh.
 4. **POV and camera:** Objective extreme close-up at eye level, slight three-quarter angle; natural macro portrait compression.
-5. **Composition and blocking:** Frame eyes, brows and upper cheek; gaze points back toward crossing; no watcher or prop in crop. **Background separation:** Do not render a literal environment; use negative space, a restrained gradient or screentone, preserving only the focal subject/prop.
+5. **Composition and blocking:** Frame eyes, brows and upper cheek; gaze points back toward crossing; no Eryndor Kest or prop in crop. **Background separation:** Do not render a literal environment; use negative space, a restrained gradient or screentone, preserving only the focal subject/prop.
 
 6. **Character identity and appearance:** Akira only; approved face, deep-black eyes and black fringe. Approved identity reference: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png; canonical outfit authority: 04_CHARACTERS/akira_daily_outfit.md.  Approved identity sheet: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; outfit authority: `04_CHARACTERS/akira_daily_outfit.md`.
 
@@ -1392,14 +1392,14 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 12. **Dialogue / narration / SFX:** Dialogue NONE; narration NONE; SFX: Ambient sound softens. Lettering remains post-production; do not render text inside artwork.
 13. **Image-generation prompt:** Japanese manga extreme close-up of Akira's deep-black eyes and brow as confidence falters and his gaze shifts back toward the pedestrian crossing, subtle eyelid tension, natural catchlights, layered black fringe, soft dusk city bokeh, no text. Premium full-color Japanese manga illustration, expressive but scene-appropriate manga acting, confident variable-weight linework and background rendering strictly limited to the assigned BG level; Webtoon applies only to vertical scroll paneling. No text or lettering. Background enforcement: BG-0; Do not render a literal environment; use negative space, a restrained gradient or screentone, preserving only the focal subject/prop. Japanese manga character drawing and visual storytelling remain dominant; vertical Webtoon scroll paneling only. Do not add unlisted environment details.
    **Panel-specific character-sheet attachments:** `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`. Use only references for characters visible in this panel crop; do not add off-panel characters.
-14. **Negative prompt / prohibitions:** No red pupil, glowing iris, supernatural vision, aura, tear effect, new mark, watcher reflection or text. No logos, watermarks, speech balloons, captions or generated text.
-15. **Continuity handoff:** Akira remains at the corner but turns attention toward crossing. P22 returns to long street view of watcher at alley mouth.
+14. **Negative prompt / prohibitions:** No red pupil, glowing iris, supernatural vision, aura, tear effect, new mark, Eryndor Kest reflection or text. No logos, watermarks, speech balloons, captions or generated text.
+15. **Continuity handoff:** Akira remains at the corner but turns attention toward crossing. P22 returns to long street view of Eryndor Kest at alley mouth.
 16. **QC acceptance criteria:** Deep-black eyes stay ordinary; gaze direction clear; crop contains only Akira; expression reads uncertainty; no new power.
 
 ### PANEL 22 — 16-FIELD VISUAL LOCK
 
-1. **Panel ID and story beat:** 008-22. The watcher pauses at a narrow alley mouth and seems to face Akira's direction; the route remains unexplained.
-2. **Scroll function and format:** Tall long shot, approximately 2:3. **Background BG-3:** Alley mouth and wall planes establish the watcher's position. Render only the spatial anchors named in Field 9; soften incidental architecture and signage.
+1. **Panel ID and story beat:** 008-22. Eryndor Kest (identity concealed in-story) pauses at a narrow alley mouth and seems to face Akira's direction; the route remains unexplained.
+2. **Scroll function and format:** Tall long shot, approximately 2:3. **Background BG-3:** Alley mouth and wall planes establish Eryndor Kest (identity concealed in-story)'s position. Render only the spatial anchors named in Field 9; soften incidental architecture and signage.
 
 3. **Location and time:** Adjoining street and narrow alley entrance, early dusk; endpoint and route remain unknown.
 4. **POV and camera:** Objective long shot down street at pedestrian height, natural 70mm lens feel.
@@ -1409,7 +1409,7 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 
 7. **Pose and action:** Watcher pauses with one foot settled and torso subtly angled toward Akira; arms relaxed, no gesture.
 8. **Expression and performance:** Face unreadable; no emotion or intent can be inferred.
-9. **Environment and props:** Street pavement, storefront edge, wall and alley mouth only; no gate, device, weapon or faction marker. **Background rendering:** BG-3. Alley mouth and wall planes establish the watcher's position. Render only the spatial anchors named in Field 9; soften incidental architecture and signage.
+9. **Environment and props:** Street pavement, storefront edge, wall and alley mouth only; no gate, device, weapon or faction marker. **Background rendering:** BG-3. Alley mouth and wall planes establish Eryndor Kest (identity concealed in-story)'s position. Render only the spatial anchors named in Field 9; soften incidental architecture and signage.
 
 10. **Lighting and palette:** Early dusk, slightly cooler shadows with sufficient ambient exposure; no villain spotlight.
 11. **Motion and effects:** Minimal pause, wind and ordinary street ambience; no effects.
@@ -1440,33 +1440,33 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 12. **Dialogue / narration / SFX:** Akira (thought): “It knows I'm following.” | SFX: Footsteps slow. Lettering remains post-production; no text is rendered inside artwork.
 13. **Image-generation prompt:** Full-color Japanese manga medium three-quarter view of Akira slowing at an ordinary city corner, scanning a narrow alley and adjoining street with quiet concern, canonical black zip hoodie and school bag, late-dusk urban setting, no combat pose. Full-color Japanese manga illustration with expressive but scene-appropriate acting, confident variable-weight linework and background rendering strictly limited to the assigned BG level; Webtoon applies only to vertical scroll paneling. No text or lettering. Background enforcement: BG-2; Render a simplified setting using only the continuity anchors named in Field 9; omit decorative clutter. Japanese manga character drawing and visual storytelling remain dominant; vertical Webtoon scroll paneling only. Do not add unlisted environment details.
    **Panel-specific character-sheet attachments:** `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`. Use only references for characters visible in this panel crop; do not add off-panel characters.
-14. **Negative prompt / prohibitions:** No clenched fists, weapon, combat stance, special vision, aura, watcher face, identity clue, extra character or lettering. No logos, watermarks, speech balloons, captions or generated text.
+14. **Negative prompt / prohibitions:** No clenched fists, weapon, combat stance, special vision, aura, Eryndor Kest face, identity clue, extra character or lettering. No logos, watermarks, speech balloons, captions or generated text.
 15. **Continuity handoff:** Akira remains at the street corner until P24; the alley mouth stays in the same screen position. His bag remains with him.
 16. **QC acceptance criteria:** Akira identity/outfit match; both routes are legible; he remains outside the alley; no new prop or ability is shown.
 
 ### PANEL 24 — 16-FIELD VISUAL LOCK
 
-1. **Panel ID and story beat:** 008-24. The anonymous watcher walks into the alley without looking back; Akira observes from the entrance.
-2. **Scroll function and format:** Tall over-shoulder vertical panel, approximately 2:3. **Background BG-3:** Alley depth and distance between Akira and watcher must read. Render only the spatial anchors named in Field 9; soften incidental architecture and signage.
+1. **Panel ID and story beat:** 008-24. The anonymous Eryndor Kest walks into the alley without looking back; Akira observes from the entrance.
+2. **Scroll function and format:** Tall over-shoulder vertical panel, approximately 2:3. **Background BG-3:** Alley depth and distance between Akira and Eryndor Kest must read. Render only the spatial anchors named in Field 9; soften incidental architecture and signage.
 
 3. **Location and time:** Same street corner and alley mouth, early dusk; no time jump.
 4. **POV and camera:** Over Akira's shoulder toward the alley, eye-level, natural 50mm perspective.
-5. **Composition and blocking:** Akira's near shoulder/head edge anchors foreground; watcher small and farther inside the passage, back turned. Keep visible distance between them. **Background separation:** Render only the spatial anchors named in Field 9; soften incidental architecture and signage.
+5. **Composition and blocking:** Akira's near shoulder/head edge anchors foreground; Eryndor Kest small and farther inside the passage, back turned. Keep visible distance between them. **Background separation:** Render only the spatial anchors named in Field 9; soften incidental architecture and signage.
 
 6. **Character identity and appearance:** Akira partly visible in foreground; Akira Kurogane: approved face, messy layered deep-black hair, deep-black eyes and lean-athletic proportions; canonical predominantly black zip hoodie with one narrow light stripe on upper back only, white crew-neck T-shirt, black cargo joggers with narrow blue straps, black-white-blue high-top sneakers. Reference: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; outfit authority: `04_CHARACTERS/akira_daily_outfit.md`. Watcher visible at distance: Watcher: adult-sized anonymous human figure in plain dark neutral clothing; face entirely unidentifiable by distance and angle. Visual anchor limited to Chapter 001 Panel 31. TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE; do not attach a named character sheet or infer identity.  Approved identity sheet: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; outfit authority: `04_CHARACTERS/akira_daily_outfit.md`.
 
 7. **Pose and action:** Watcher walks inward at ordinary pace without turning back. Akira holds position and does not follow yet.
-8. **Expression and performance:** Akira's attention fixed on the figure; watcher face unseen.
-9. **Environment and props:** Alley mouth, pavement, plain walls and depth of passage. No portal or open threshold. **Background rendering:** BG-3. Alley depth and distance between Akira and watcher must read. Render only the spatial anchors named in Field 9; soften incidental architecture and signage.
+8. **Expression and performance:** Akira's attention fixed on the figure; Eryndor Kest face unseen.
+9. **Environment and props:** Alley mouth, pavement, plain walls and depth of passage. No portal or open threshold. **Background rendering:** BG-3. Alley depth and distance between Akira and Eryndor Kest must read. Render only the spatial anchors named in Field 9; soften incidental architecture and signage.
 
 10. **Lighting and palette:** Natural dusk light from the street, fading toward alley interior.
 11. **Motion and effects:** Ordinary walking only; no supernatural transition.
 12. **Dialogue / narration / SFX:** Dialogue: NONE | SFX: Footsteps fade. Lettering remains post-production; no text is rendered inside artwork.
 13. **Image-generation prompt:** Japanese manga over-Akira's-shoulder view into a narrow ordinary city alley; a small anonymous adult-sized dark-neutral figure walks inward with back to camera, while Akira's shoulder is a soft foreground anchor, realistic distance and perspective. Full-color Japanese manga illustration with expressive but scene-appropriate acting, confident variable-weight linework and background rendering strictly limited to the assigned BG level; Webtoon applies only to vertical scroll paneling. No text or lettering. Background enforcement: BG-3; Render only the spatial anchors named in Field 9; soften incidental architecture and signage. Japanese manga character drawing and visual storytelling remain dominant; vertical Webtoon scroll paneling only. Do not add unlisted environment details.
    **Panel-specific character-sheet attachments:** `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`. Use only references for characters visible in this panel crop; do not add off-panel characters.
-14. **Negative prompt / prohibitions:** No watcher face, insignia, weapon, special accessory, portal, glow, teleportation, extra person or watermark. No logos, watermarks, speech balloons, captions or generated text.
+14. **Negative prompt / prohibitions:** No Eryndor Kest face, insignia, weapon, special accessory, portal, glow, teleportation, extra person or watermark. No logos, watermarks, speech balloons, captions or generated text.
 15. **Continuity handoff:** Watcher continues inward; Akira remains at the mouth. P25 cuts to Akira's hand on his bag strap.
-16. **QC acceptance criteria:** Both figures' distance reads clearly; watcher back remains turned; no identity detail; Akira stays outside.
+16. **QC acceptance criteria:** Both figures' distance reads clearly; Eryndor Kest back remains turned; no identity detail; Akira stays outside.
 
 ### PANEL 25 — 16-FIELD VISUAL LOCK
 
@@ -1512,7 +1512,7 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 12. **Dialogue / narration / SFX:** Dialogue: NONE | SFX: Distant traffic becomes muffled. Lettering remains post-production; no text is rendered inside artwork.
 13. **Image-generation prompt:** Full-color Japanese manga wide vertical view into a narrow realistic city service alley: Akira cautiously steps inside, fixed pipe runs and one utility cabinet lead toward a closed metal service gate set into a continuous far wall, natural dusk light from entrance. Full-color Japanese manga illustration with expressive but scene-appropriate acting, confident variable-weight linework and background rendering strictly limited to the assigned BG level; Webtoon applies only to vertical scroll paneling. No text or lettering. Background enforcement: BG-3; Render only the spatial anchors named in Field 9; soften incidental architecture and signage. Japanese manga character drawing and visual storytelling remain dominant; vertical Webtoon scroll paneling only. Do not add unlisted environment details.
    **Panel-specific character-sheet attachments:** `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`. Use only references for characters visible in this panel crop; do not add off-panel characters.
-14. **Negative prompt / prohibitions:** No portal, hidden side passage, roof opening, extra gate, fantasy architecture, watcher close-up, readable signage, aura or lettering. No logos, watermarks, speech balloons, captions or generated text.
+14. **Negative prompt / prohibitions:** No portal, hidden side passage, roof opening, extra gate, fantasy architecture, Eryndor Kest close-up, readable signage, aura or lettering. No logos, watermarks, speech balloons, captions or generated text.
 15. **Continuity handoff:** Lock exact pipe, cabinet, gate, wall and single-entrance geometry for P27–P42; Akira enters with bag still on same shoulder.
 16. **QC acceptance criteria:** Alley width/depth believable; all fixtures fixed; only one entrance; gate closed; Akira's entry and bag position correct.
 
@@ -1537,12 +1537,12 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 13. **Image-generation prompt:** Japanese manga rear tracking view of Akira walking carefully down the same narrow service alley, school bag on same shoulder, fixed pipes and utility cabinet ahead, natural urban perspective. Full-color Japanese manga illustration with expressive but scene-appropriate acting, confident variable-weight linework and background rendering strictly limited to the assigned BG level; Webtoon applies only to vertical scroll paneling. No text or lettering. Background enforcement: BG-2; Render a simplified setting using only the continuity anchors named in Field 9; omit decorative clutter. Japanese manga character drawing and visual storytelling remain dominant; vertical Webtoon scroll paneling only. Do not add unlisted environment details.
    **Panel-specific character-sheet attachments:** `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`. Use only references for characters visible in this panel crop; do not add off-panel characters.
 14. **Negative prompt / prohibitions:** No stealth crouch, combat stance, weapon, extra character, aura, portal, changed alley layout or text. No logos, watermarks, speech balloons, captions or generated text.
-15. **Continuity handoff:** Akira advances several steps toward cabinet and far wall. P28 shows watcher ahead near fixed cabinet.
+15. **Continuity handoff:** Akira advances several steps toward cabinet and far wall. P28 shows Eryndor Kest ahead near fixed cabinet.
 16. **QC acceptance criteria:** Bag remains on same shoulder; stride natural; alley features fixed; no new exit.
 
 ### PANEL 28 — 16-FIELD VISUAL LOCK
 
-1. **Panel ID and story beat:** 008-28. The watcher is briefly visible near the far wall, partly hidden by the fixed utility cabinet.
+1. **Panel ID and story beat:** 008-28. Eryndor Kest (identity concealed in-story) is briefly visible near the far wall, partly hidden by the fixed utility cabinet.
 2. **Scroll function and format:** Tall long shot down the alley, approximately 2:3. **Background BG-3:** Show far wall, cabinet and gate to preserve disappearance geometry. Render only the spatial anchors named in Field 9; soften incidental architecture and signage.
 
 3. **Location and time:** Same alley, far end near utility cabinet and closed gate, dusk.
@@ -1561,7 +1561,7 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 13. **Image-generation prompt:** Japanese manga long view down the established narrow alley; one small anonymous adult-sized figure in plain dark neutral clothing stands partly occluded beside the fixed utility cabinet near the continuous far wall and closed gate, no identifiable face. Full-color Japanese manga illustration with expressive but scene-appropriate acting, confident variable-weight linework and background rendering strictly limited to the assigned BG level; Webtoon applies only to vertical scroll paneling. No text or lettering. Background enforcement: BG-3; Render only the spatial anchors named in Field 9; soften incidental architecture and signage. Japanese manga character drawing and visual storytelling remain dominant; vertical Webtoon scroll paneling only. Do not add unlisted environment details.
 
 14. **Negative prompt / prohibitions:** No visible side passage, gap, door, portal, aura, weapon, distinctive accessory, second figure or face detail. No logos, watermarks, speech balloons, captions or generated text.
-15. **Continuity handoff:** Maintain watcher position by cabinet and unchanged wall/gate geometry for P29–P30; P29 introduces only a passing vehicle's light from entrance.
+15. **Continuity handoff:** Maintain Eryndor Kest position by cabinet and unchanged wall/gate geometry for P29–P30; P29 introduces only a passing vehicle's light from entrance.
 16. **QC acceptance criteria:** Watcher appears briefly; cabinet/wall geometry agrees with P26; no plausible exit is shown; identity remains hidden.
 
 ### PANEL 29 — 16-FIELD VISUAL LOCK
@@ -1573,7 +1573,7 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 4. **POV and camera:** Akira POV from mid-alley, stable camera and lens matching view used in P30.
 5. **Composition and blocking:** Same wall lines, cabinet and closed gate. Headlight sweep changes illumination/shadow only; vehicle remains off-screen outside entrance. **Background separation:** Render a simplified setting using only the continuity anchors named in Field 9; omit decorative clutter.
 
-6. **Character identity and appearance:** No character visible; camera is Akira's POV. Do not show watcher or Akira's face. 
+6. **Character identity and appearance:** No character visible; camera is Akira's POV. Do not show Eryndor Kest or Akira's face. 
 
 7. **Pose and action:** Akira blinks off-panel; hold one instant during the headlight sweep.
 8. **Expression and performance:** No face visible; no expression displayed.
@@ -1583,18 +1583,18 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 11. **Motion and effects:** Light and shadow movement only; no flash burst, smoke or supernatural effect.
 12. **Dialogue / narration / SFX:** Dialogue: NONE | SFX: WHOOSH. Lettering remains post-production; no text is rendered inside artwork.
 13. **Image-generation prompt:** Akira POV down the same narrow alley as a passing vehicle outside the entrance briefly sweeps headlights across fixed pipes, utility cabinet and closed gate; realistic urban light change, no car inside alley. Full-color Japanese manga illustration with expressive but scene-appropriate acting, confident variable-weight linework and background rendering strictly limited to the assigned BG level; Webtoon applies only to vertical scroll paneling. No text or lettering. Background enforcement: BG-2; Render a simplified setting using only the continuity anchors named in Field 9; omit decorative clutter. Japanese manga character drawing and visual storytelling remain dominant; vertical Webtoon scroll paneling only. Do not add unlisted environment details.
-14. **Negative prompt / prohibitions:** No vehicle entering alley, driver, watcher face, blur disappearance, smoke, portal, aura, spatial distortion or lettering. No logos, watermarks, speech balloons, captions or generated text.
+14. **Negative prompt / prohibitions:** No vehicle entering alley, driver, Eryndor Kest face, blur disappearance, smoke, portal, aura, spatial distortion or lettering. No logos, watermarks, speech balloons, captions or generated text.
 15. **Continuity handoff:** P30 must match this exact camera position, lens feel, crop and fixed architecture after headlights pass.
 16. **QC acceptance criteria:** Headlight direction plausible; car remains outside; landmarks unchanged; no person or effect is created by light.
 
 ### PANEL 30 — 16-FIELD VISUAL LOCK
 
-1. **Panel ID and story beat:** 008-30. After the passing light settles, the watcher is absent while far wall, gate and cabinet remain unchanged.
+1. **Panel ID and story beat:** 008-30. After the passing light settles, Eryndor Kest (identity concealed in-story) is absent while far wall, gate and cabinet remain unchanged.
 2. **Scroll function and format:** Matched long shot, approximately 2:3; same composition as P28/P29. **Background BG-3:** Matched empty view requires gate, cabinet and pipes to remain fixed. Render only the spatial anchors named in Field 9; soften incidental architecture and signage.
 
 3. **Location and time:** Same mid-alley viewpoint toward far end, dusk.
 4. **POV and camera:** Objective/POV long shot locked to P28/P29 camera, lens and crop; no axis change.
-5. **Composition and blocking:** Position occupied by watcher in P28 is now empty. Cabinet, continuous wall, closed gate and pipework are identical in position and scale. **Background separation:** Render only the spatial anchors named in Field 9; soften incidental architecture and signage.
+5. **Composition and blocking:** Position occupied by Eryndor Kest in P28 is now empty. Cabinet, continuous wall, closed gate and pipework are identical in position and scale. **Background separation:** Render only the spatial anchors named in Field 9; soften incidental architecture and signage.
 
 6. **Character identity and appearance:** No character visible. Watcher is absent; do not show Akira or any other figure. 
 
@@ -1605,10 +1605,10 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 10. **Lighting and palette:** Return to ordinary dusk illumination after vehicle passes; only temporary sweep is gone.
 11. **Motion and effects:** No particles, blur, smoke, energy, portal or distortion. Silence only.
 12. **Dialogue / narration / SFX:** Akira: “What?” | SFX: Silence. Lettering remains post-production; no text is rendered inside artwork.
-13. **Image-generation prompt:** Matched Japanese manga long shot of same narrow alley after passing headlights fade; watcher simply absent while fixed utility cabinet, continuous far wall, pipe runs and closed locked gate remain unchanged, no explanation or effect. Full-color Japanese manga illustration with expressive but scene-appropriate acting, confident variable-weight linework and background rendering strictly limited to the assigned BG level; Webtoon applies only to vertical scroll paneling. No text or lettering. Background enforcement: BG-3; Render only the spatial anchors named in Field 9; soften incidental architecture and signage. Japanese manga character drawing and visual storytelling remain dominant; vertical Webtoon scroll paneling only. Do not add unlisted environment details.
+13. **Image-generation prompt:** Matched Japanese manga long shot of same narrow alley after passing headlights fade; Eryndor Kest simply absent while fixed utility cabinet, continuous far wall, pipe runs and closed locked gate remain unchanged, no explanation or effect. Full-color Japanese manga illustration with expressive but scene-appropriate acting, confident variable-weight linework and background rendering strictly limited to the assigned BG level; Webtoon applies only to vertical scroll paneling. No text or lettering. Background enforcement: BG-3; Render only the spatial anchors named in Field 9; soften incidental architecture and signage. Japanese manga character drawing and visual storytelling remain dominant; vertical Webtoon scroll paneling only. Do not add unlisted environment details.
 14. **Negative prompt / prohibitions:** No open gate, new doorway, hidden passage, fade effect, ghost trace, portal, blur, extra person, supernatural light or readable text. No logos, watermarks, speech balloons, captions or generated text.
 15. **Continuity handoff:** Watcher absent by omission only; Akira remains inside alley. P31 shows him checking fixtures without touching them.
-16. **QC acceptance criteria:** Camera/crop and fixtures match P28/P29; watcher absent; gate/wall/cabinet unchanged; no method shown.
+16. **QC acceptance criteria:** Camera/crop and fixtures match P28/P29; Eryndor Kest absent; gate/wall/cabinet unchanged; no method shown.
 
 ### PANEL 31 — 16-FIELD VISUAL LOCK
 
@@ -1630,7 +1630,7 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 12. **Dialogue / narration / SFX:** Akira (thought): “There isn't anywhere to go.” | SFX: Distant drip. Lettering remains post-production; no text is rendered inside artwork.
 13. **Image-generation prompt:** Full-color Japanese manga medium shot of Akira visually checking an ordinary alley utility cabinet and continuous side walls without touching anything, locked gate visible in depth, puzzled wary expression, canonical outfit. Full-color Japanese manga illustration with expressive but scene-appropriate acting, confident variable-weight linework and background rendering strictly limited to the assigned BG level; Webtoon applies only to vertical scroll paneling. No text or lettering. Background enforcement: BG-2; Render a simplified setting using only the continuity anchors named in Field 9; omit decorative clutter. Japanese manga character drawing and visual storytelling remain dominant; vertical Webtoon scroll paneling only. Do not add unlisted environment details.
    **Panel-specific character-sheet attachments:** `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`. Use only references for characters visible in this panel crop; do not add off-panel characters.
-14. **Negative prompt / prohibitions:** No touching/opening cabinet, climbing, forcing gate, new hatch, hidden door, watcher, aura, special vision or text. No logos, watermarks, speech balloons, captions or generated text.
+14. **Negative prompt / prohibitions:** No touching/opening cabinet, climbing, forcing gate, new hatch, hidden door, Eryndor Kest, aura, special vision or text. No logos, watermarks, speech balloons, captions or generated text.
 15. **Continuity handoff:** Akira moves closer to terminal end by looking around, then proceeds to gate in P32. Fixtures remain fixed.
 16. **QC acceptance criteria:** Akira remains non-invasive; hands do not touch fixtures; continuous wall/gate visible; no hidden exit.
 
@@ -1654,7 +1654,7 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 12. **Dialogue / narration / SFX:** Dialogue: NONE | SFX: Footsteps stop. Lettering remains post-production; no text is rendered inside artwork.
 13. **Image-generation prompt:** Japanese manga rear wide view of Akira at end of same narrow alley, stopping before continuous masonry wall and closed locked metal service gate, fixed pipes and utility cabinet in place, canonical outfit. Full-color Japanese manga illustration with expressive but scene-appropriate acting, confident variable-weight linework and background rendering strictly limited to the assigned BG level; Webtoon applies only to vertical scroll paneling. No text or lettering. Background enforcement: BG-3; Render only the spatial anchors named in Field 9; soften incidental architecture and signage. Japanese manga character drawing and visual storytelling remain dominant; vertical Webtoon scroll paneling only. Do not add unlisted environment details.
    **Panel-specific character-sheet attachments:** `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`. Use only references for characters visible in this panel crop; do not add off-panel characters.
-14. **Negative prompt / prohibitions:** No open passage, door gap, roof access, ladder, watcher, portal, forced entry or changed fixture. No logos, watermarks, speech balloons, captions or generated text.
+14. **Negative prompt / prohibitions:** No open passage, door gap, roof access, ladder, Eryndor Kest, portal, forced entry or changed fixture. No logos, watermarks, speech balloons, captions or generated text.
 15. **Continuity handoff:** P33 moves to macro lock detail. Keep gate, latch, lock and masonry seam unchanged.
 16. **QC acceptance criteria:** Dead-end wall visibly continuous; gate closed and locked; Akira stops before contact; bag/costume stable.
 
@@ -1684,7 +1684,7 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 
 ### PANEL 34 — 16-FIELD VISUAL LOCK
 
-1. **Panel ID and story beat:** 008-34. Akira slowly turns from the locked gate, unable to explain where the watcher went.
+1. **Panel ID and story beat:** 008-34. Akira slowly turns from the locked gate, unable to explain where Eryndor Kest (identity concealed in-story) went.
 2. **Scroll function and format:** Medium close-up, approximately 4:5. **Background BG-1:** Reaction close-up; retain a narrow wall/gate cue. Use only the named location cue, surface or prop context; leave the wider setting unrendered or softly abstracted.
 
 3. **Location and time:** Near terminal wall and locked gate at far end of alley, dusk.
@@ -1702,7 +1702,7 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 12. **Dialogue / narration / SFX:** Dialogue: NONE | SFX: Ambient city noise drops away. Lettering remains post-production; no text is rendered inside artwork.
 13. **Image-generation prompt:** Full-color Japanese manga three-quarter close-up of Akira slowly turning away from intact locked service gate, searching empty alley with confused guarded expression, canonical appearance, subtle dusk light. Full-color Japanese manga illustration with expressive but scene-appropriate acting, confident variable-weight linework and background rendering strictly limited to the assigned BG level; Webtoon applies only to vertical scroll paneling. No text or lettering. Background enforcement: BG-1; Use only the named location cue, surface or prop context; leave the wider setting unrendered or softly abstracted. Japanese manga character drawing and visual storytelling remain dominant; vertical Webtoon scroll paneling only. Do not add unlisted environment details.
    **Panel-specific character-sheet attachments:** `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`. Use only references for characters visible in this panel crop; do not add off-panel characters.
-14. **Negative prompt / prohibitions:** No panic, supernatural glow, watcher, ghost image, hidden exit, weapon, power aura or text. No logos, watermarks, speech balloons, captions or generated text.
+14. **Negative prompt / prohibitions:** No panic, supernatural glow, Eryndor Kest, ghost image, hidden exit, weapon, power aura or text. No logos, watermarks, speech balloons, captions or generated text.
 15. **Continuity handoff:** Akira remains near far end. P35 widens to show still alley as unexplained cold sensation passes.
 16. **QC acceptance criteria:** Identity/outfit correct; gate/wall edge anchors location; expression confused, not terrified; no new clue.
 
@@ -1774,7 +1774,7 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 12. **Dialogue / narration / SFX:** Dialogue: NONE | SFX: Silence. Lettering remains post-production; no text is rendered inside artwork.
 13. **Image-generation prompt:** Japanese manga over-the-shoulder view from behind Akira down unchanged narrow alley toward distant entrance; passage completely empty, no second person or shadow, realistic urban dusk. Full-color Japanese manga illustration with expressive but scene-appropriate acting, confident variable-weight linework and background rendering strictly limited to the assigned BG level; Webtoon applies only to vertical scroll paneling. No text or lettering. Background enforcement: BG-3; Render only the spatial anchors named in Field 9; soften incidental architecture and signage. Japanese manga character drawing and visual storytelling remain dominant; vertical Webtoon scroll paneling only. Do not add unlisted environment details.
    **Panel-specific character-sheet attachments:** `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`. Use only references for characters visible in this panel crop; do not add off-panel characters.
-14. **Negative prompt / prohibitions:** No watcher, shadow-person, reflection, hidden figure, portal, mist, frost, sound-wave graphic or extra exit. No logos, watermarks, speech balloons, captions or generated text.
+14. **Negative prompt / prohibitions:** No Eryndor Kest, shadow-person, reflection, hidden figure, portal, mist, frost, sound-wave graphic or extra exit. No logos, watermarks, speech balloons, captions or generated text.
 15. **Continuity handoff:** This empty view precedes unexplained voice. P38 cuts tight to Akira's ear/profile; no speaker is revealed.
 16. **QC acceptance criteria:** Passage empty and readable; Akira only as partial foreground anchor; fixed alley geometry preserved.
 
@@ -1822,7 +1822,7 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 12. **Dialogue / narration / SFX:** Akira: “Who's there?” | SFX: SHK. Lettering remains post-production; no text is rendered inside artwork.
 13. **Image-generation prompt:** Japanese manga dynamic medium shot of Akira turning sharply in an empty alley, natural shoulder/head rotation, startled but controlled expression, same fixed pipe/wall geometry, no other person or supernatural effect. Full-color Japanese manga illustration with expressive but scene-appropriate acting, confident variable-weight linework and background rendering strictly limited to the assigned BG level; Webtoon applies only to vertical scroll paneling. No text or lettering. Background enforcement: BG-2; Render a simplified setting using only the continuity anchors named in Field 9; omit decorative clutter. Japanese manga character drawing and visual storytelling remain dominant; vertical Webtoon scroll paneling only. Do not add unlisted environment details.
    **Panel-specific character-sheet attachments:** `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`. Use only references for characters visible in this panel crop; do not add off-panel characters.
-14. **Negative prompt / prohibitions:** No watcher, hidden figure, duplicate body, supernatural smear, portal, aura, weapon, glowing eyes, gore or text. No logos, watermarks, speech balloons, captions or generated text.
+14. **Negative prompt / prohibitions:** No Eryndor Kest, hidden figure, duplicate body, supernatural smear, portal, aura, weapon, glowing eyes, gore or text. No logos, watermarks, speech balloons, captions or generated text.
 15. **Continuity handoff:** Akira faces previously empty space. P40 holds on his POV of the same empty alley.
 16. **QC acceptance criteria:** Turn anatomy coherent; faced area visibly empty; outfit/identity correct; no visual answer or effect.
 
@@ -1883,7 +1883,7 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 4. **POV and camera:** Objective wide shot from across street facing alley entrance; natural 35mm perspective.
 5. **Composition and blocking:** Akira exits from inside alley onto foreground sidewalk, glancing back once over shoulder, then turning along main street. Alley behind him appears empty. **Background separation:** Use only the named location cue, surface or prop context; leave the wider setting unrendered or softly abstracted.
 
-6. **Character identity and appearance:** Akira only; approved face and canonical outfit, school bag on same shoulder. Akira Kurogane: approved face, messy layered deep-black hair, deep-black eyes and lean-athletic proportions; canonical predominantly black zip hoodie with one narrow light stripe on upper back only, white crew-neck T-shirt, black cargo joggers with narrow blue straps, black-white-blue high-top sneakers. Reference: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; outfit authority: `04_CHARACTERS/akira_daily_outfit.md`. No watcher visible.  Approved identity sheet: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; outfit authority: `04_CHARACTERS/akira_daily_outfit.md`.
+6. **Character identity and appearance:** Akira only; approved face and canonical outfit, school bag on same shoulder. Akira Kurogane: approved face, messy layered deep-black hair, deep-black eyes and lean-athletic proportions; canonical predominantly black zip hoodie with one narrow light stripe on upper back only, white crew-neck T-shirt, black cargo joggers with narrow blue straps, black-white-blue high-top sneakers. Reference: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; outfit authority: `04_CHARACTERS/akira_daily_outfit.md`. No Eryndor Kest visible.  Approved identity sheet: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; outfit authority: `04_CHARACTERS/akira_daily_outfit.md`.
 
 7. **Pose and action:** One brisk walking step as head turns back once; body continues toward main street. Do not show multiple sequential positions.
 8. **Expression and performance:** Uneasy and alert; brows slightly knit, glance back once, no exaggerated fear.
@@ -1894,9 +1894,9 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 12. **Dialogue / narration / SFX:** Dialogue: NONE | SFX: Footsteps return to city ambience. Lettering remains post-production; no text is rendered inside artwork.
 13. **Image-generation prompt:** Full-color Japanese manga wide exterior shot from across street: Akira exits narrow ordinary alley at a brisk walk, glances back once toward empty entrance, then turns onto main sidewalk, school bag on same shoulder, dusk city light, no follower. Full-color Japanese manga illustration with expressive but scene-appropriate acting, confident variable-weight linework and background rendering strictly limited to the assigned BG level; Webtoon applies only to vertical scroll paneling. No text or lettering. Background enforcement: BG-1; Use only the named location cue, surface or prop context; leave the wider setting unrendered or softly abstracted. Japanese manga character drawing and visual storytelling remain dominant; vertical Webtoon scroll paneling only. Do not add unlisted environment details.
    **Panel-specific character-sheet attachments:** `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`. Use only references for characters visible in this panel crop; do not add off-panel characters.
-14. **Negative prompt / prohibitions:** No watcher, second silhouette, hidden exit, portal, aura, chase, supernatural effect, changed outfit or readable signage. No logos, watermarks, speech balloons, captions or generated text.
+14. **Negative prompt / prohibitions:** No Eryndor Kest, second silhouette, hidden exit, portal, aura, chase, supernatural effect, changed outfit or readable signage. No logos, watermarks, speech balloons, captions or generated text.
 15. **Continuity handoff:** Alley remains empty behind Akira. P43 occurs later that evening inside apartment; do not imply immediate travel cut.
-16. **QC acceptance criteria:** Akira and bag continuity correct; single glance back; one physical exit; no watcher visible; city ambience returns.
+16. **QC acceptance criteria:** Akira and bag continuity correct; single glance back; one physical exit; no Eryndor Kest visible; city ambience returns.
 
 ### PANEL 43 — 16-FIELD VISUAL LOCK
 
@@ -1918,7 +1918,7 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 12. **Dialogue / narration / SFX:** Amaya: “What's wrong?” | SFX: Door closes. Lettering remains post-production; do not render text inside the artwork.
 13. **Image-generation prompt:** Full-color Japanese manga medium interior shot from near an apartment hallway: Akira enters with his school bag, visibly unsettled but composed, while Amaya looks up from the living room. Preserve their approved faces and canonical daily outfits, warm evening light, natural sibling acting, no text. Premium full-color Japanese manga illustration with scene-appropriate expressive acting, confident variable-weight linework and background rendering strictly limited to the assigned BG level; Webtoon applies only to vertical scroll paneling. No text or lettering. Background enforcement: BG-3; Render only the spatial anchors named in Field 9; soften incidental architecture and signage. Japanese manga character drawing and visual storytelling remain dominant; vertical Webtoon scroll paneling only. Do not add unlisted environment details.
    **Panel-specific character-sheet attachments:** `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png`. Use only references for characters visible in this panel crop; do not add off-panel characters.
-14. **Negative prompt / prohibitions:** No watcher, third person, pendant, notebook, jewelry box, lore vision, glow, crying, exaggerated fear, changed outfits or readable text. No logos, watermarks, speech balloons, captions or generated text.
+14. **Negative prompt / prohibitions:** No Eryndor Kest, third person, pendant, notebook, jewelry box, lore vision, glow, crying, exaggerated fear, changed outfits or readable text. No logos, watermarks, speech balloons, captions or generated text.
 15. **Continuity handoff:** Akira enters the living area with the bag still on his shoulder. P44 keeps both in the same positions and shows him setting the bag down.
 16. **QC acceptance criteria:** Both character identities and outfits match approved references; Amaya's eyeline meets Akira; door/room geography is coherent; no unapproved prop or third person.
 
@@ -1948,7 +1948,7 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 
 ### PANEL 45 — 16-FIELD VISUAL LOCK
 
-1. **Panel ID and story beat:** 008-45. Akira recounts the encounter plainly and without claiming to know how the watcher disappeared.
+1. **Panel ID and story beat:** 008-45. Akira recounts the encounter plainly and without claiming to know how Eryndor Kest (identity concealed in-story) disappeared.
 2. **Scroll function and format:** Compact close-up on Akira, approximately 4:5. **Background BG-2:** Face-led account; soft interior cue only. Render a simplified setting using only the continuity anchors named in Field 9; omit decorative clutter.
 
 3. **Location and time:** Same living room, continuous conversation, evening.
@@ -1966,7 +1966,7 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 12. **Dialogue / narration / SFX:** Akira: “The person from the rooftops. It disappeared at the end of a locked alley.” | SFX: NONE. Lettering remains post-production; do not render text inside the artwork.
 13. **Image-generation prompt:** Full-color Japanese manga close-up of Akira Kurogane speaking plainly during a serious conversation at home, controlled focused expression, approved black hair and deep-black eyes, canonical black hoodie and white T-shirt where visible, warm living-room light, no flashback, no text. Premium full-color Japanese manga illustration with scene-appropriate expressive acting, confident variable-weight linework and background rendering strictly limited to the assigned BG level; Webtoon applies only to vertical scroll paneling. No text or lettering. Background enforcement: BG-2; Render a simplified setting using only the continuity anchors named in Field 9; omit decorative clutter. Japanese manga character drawing and visual storytelling remain dominant; vertical Webtoon scroll paneling only. Do not add unlisted environment details.
    **Panel-specific character-sheet attachments:** `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`. Use only references for characters visible in this panel crop; do not add off-panel characters.
-14. **Negative prompt / prohibitions:** No watcher shown, rooftop flashback, alley insert, invented explanation, supernatural effect, pendant, notebook, Amaya in frame, extra character or lettering. No logos, watermarks, speech balloons, captions or generated text.
+14. **Negative prompt / prohibitions:** No Eryndor Kest shown, rooftop flashback, alley insert, invented explanation, supernatural effect, pendant, notebook, Amaya in frame, extra character or lettering. No logos, watermarks, speech balloons, captions or generated text.
 15. **Continuity handoff:** Akira remains standing; bag remains on floor beside him. P46 cuts to Amaya's response from the reverse angle.
 16. **QC acceptance criteria:** Only Akira is visually described; exact dialogue retained; expression factual and controlled; no visual explanation is added.
 
@@ -2061,7 +2061,7 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 11. **Motion and effects:** Static hold; night ambience only.
 12. **Dialogue / narration / SFX:** Dialogue: NONE | SFX: Night ambience. Lettering remains post-production; do not render text inside the artwork.
 13. **Image-generation prompt:** Distant nighttime Japanese manga exterior of an ordinary apartment building across a street, one dark upper-floor window with a barely discernible humanlike shape behind the glass, shape too small and shadowed to identify, restrained urban night atmosphere, no readable address or text. Premium full-color Japanese manga illustration with scene-appropriate expressive acting, confident variable-weight linework and background rendering strictly limited to the assigned BG level; Webtoon applies only to vertical scroll paneling. No text or lettering. Background enforcement: BG-3; Render only the spatial anchors named in Field 9; soften incidental architecture and signage. Japanese manga character drawing and visual storytelling remain dominant; vertical Webtoon scroll paneling only. Do not add unlisted environment details.
-14. **Negative prompt / prohibitions:** No recognizable face, hair, clothing, insignia, weapon, eye color, distinct pose, visible room interior, apartment identification, watcher confirmation, duplicate figure, glowing eyes or text. No logos, watermarks, speech balloons, captions or generated text.
+14. **Negative prompt / prohibitions:** No recognizable face, hair, clothing, insignia, weapon, eye color, distinct pose, visible room interior, apartment identification, Eryndor Kest confirmation, duplicate figure, glowing eyes or text. No logos, watermarks, speech balloons, captions or generated text.
 15. **Continuity handoff:** P50 cuts immediately to an isolated eye in unlocated darkness. Do not prove that the P49 shape and P50 eye are the same individual or that the building is the siblings' window.
 16. **QC acceptance criteria:** One dark upper-floor window only contains an indistinct shape; no identifiable character or window ownership; no relation to earlier silhouettes is established.
 
@@ -2074,7 +2074,7 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 4. **POV and camera:** Objective extreme macro close-up level with one eye, shallow depth of field; crop tightly to exclude full facial structure.
 5. **Composition and blocking:** Exactly one eye occupies the focal area, with only minimal surrounding skin and darkness. Exclude nose bridge, full brow line, ear, hair silhouette, neck and background landmarks. **Background separation:** Do not render a literal environment; use negative space, a restrained gradient or screentone, preserving only the focal subject/prop.
 
-6. **Character identity and appearance:** One isolated anonymous eye only. Use the approved Red-Eyed Stranger internal eye-design reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/THE RED-EYED STRANGER — Eryndor Kest.png` solely for the pupil/iris design visible in this crop. Do not reveal the full face, name, gender, age, species, faction or any other identity feature; do not imply that every watcher silhouette is the same person.
+6. **Character identity and appearance:** One isolated anonymous eye only. Use the approved Red-Eyed Stranger internal eye-design reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/THE RED-EYED STRANGER — Eryndor Kest.png` solely for the pupil/iris design visible in this crop. Do not reveal the full face, name, gender, age, species, faction or any other identity feature; do not imply that every Eryndor Kest silhouette is the same person.
 
 7. **Pose and action:** The eye opens just enough for the pupil to contract once into the sharp red shape; capture the instant the anomaly is visible, not a sequence.
 8. **Expression and performance:** No broader facial expression can be inferred; only the isolated eye is shown.
@@ -2094,7 +2094,7 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 **Chapter:** 008 — Someone Is Watching  
 **Historical audit verdict:** PASS — no story rewrite required in this pass. **Superseded for Chapter 008 by Phase 23 (2026-12-28); retained as historical record only.**  
 **Structural verification:** 50 numbered panels; sequential numbering 01–50.  
-**Finding:** PASS. Surveillance remains partial and does not reveal the watcher; Amaya's warning preserves her independent knowledge boundary.  
+**Finding:** PASS. Surveillance remains partial and does not reveal Eryndor Kest (identity concealed in-story); Amaya's warning preserves her independent knowledge boundary.  
 **Batch 09 integration decision:** No cameo or retroactive identity assignment. This chapter's existing dramatic function is stronger when preserved; later newcomers enter at their planned debut chapters.  
 **Production status:** Existing artwork/lettering/publisher gates remain unchanged; this audit does not imply visual approval.
 
@@ -2110,23 +2110,23 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 
 ## PHASE 22 — OWNER-DIRECTED RE-AUDIT (2026-12-27)
 **Original verdict:** PASS — SUPERSEDED for Chapter 008 by the owner-directed revision initiated 2026-12-28.
-- The 50-panel / 50-lock count remains structurally correct, but the review missed location, notebook-storage, visible-character, visible-prop, reflection and watcher-design defects.
+- The 50-panel / 50-lock count remains structurally correct, but the review missed location, notebook-storage, visible-character, visible-prop, reflection and Eryndor Kest-design defects.
 - Its “current version” designation and no-further-rewrite implication are withdrawn for Chapter 008.
-- The Chapter 008 watcher and Chapter 009 entity remain separate identities; no match is confirmed.
+- The Chapter 008 Eryndor Kest and Chapter 009 entity remain separate identities; no match is confirmed.
 - **Production status:** Artwork, lettering, visual QC and publisher approval remain separate gates.
 
 
 ## PHASE 23 — OWNER-DIRECTED CHAPTER 008 REVISION (2026-12-28)
 
 **Status:** REVISION COMPLETE — all four staged ranges revised and structurally validated. Chapter script remains DRAFT pending publisher review.
-**Scope:** Correct locations, prop custody, visible-character-only descriptions, visible-prop discipline, physically plausible reflections and Chapter 001-consistent anonymous watcher design. Preserve all 50 panels, order, dialogue, SFX, story foundation and ending.
+**Scope:** Correct locations, prop custody, visible-character-only descriptions, visible-prop discipline, physically plausible reflections and Chapter 001-consistent anonymous Eryndor Kest design. Preserve all 50 panels, order, dialogue, SFX, story foundation and ending.
 **Supersession:** The “no rewrite required” verdict in Phase 20, the “no rewrite required” verdict in Phase 21, and the original “PASS — current version” verdict in Phase 22 are superseded for Chapter 008 only. Their records are retained as historical snapshots; wider findings for Chapters 002–027 are not globally invalidated. Their wider findings for Chapters 002–027 are not globally invalidated.
 
 ### Stage progress
 - [x] Stage 1 — P01–P08: kitchen / hallway locations; notebook in Akira's own writing-desk drawer; visible-character-only descriptions; synchronized source, detailed execution notes and 16-field locks.
-- [x] Stage 2 — P09–P22: school-to-shopping-street geography, reflection optics, watcher appearance and visible-character/prop audit.
+- [x] Stage 2 — P09–P22: school-to-shopping-street geography, reflection optics, Eryndor Kest appearance and visible-character/prop audit.
 - [x] Stage 3 — P23–P42: alley geometry, disappearance-by-absence, voice-source secrecy and visible-character/prop audit.
-- [x] Stage 4 — P43–P50: home return, watcher distance and single-eye ending; state, QC, release gate and final 50/50 verification.
+- [x] Stage 4 — P43–P50: home return, Eryndor Kest distance and single-eye ending; state, QC, release gate and final 50/50 verification.
 
 ### Stage 1 validation
 - Source panels P01–P08 retain exact dialogue and SFX; no panel added, removed or reordered.
@@ -2134,7 +2134,7 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 - P08 stores the notebook in the desk drawer, not the Moonveil Pendant's storage.
 - Character descriptions are limited to the character or body part actually visible in each panel.
 - No unrequested emergency fixtures are introduced as Chapter 008 props.
-- Watcher design is aligned to Chapter 001 Panel 31: adult-sized, ordinary dark neutral clothing, face unidentifiable. This is a visual constraint only and does not identify the watcher.
+- Watcher design is aligned to Chapter 001 Panel 31: adult-sized, ordinary dark neutral clothing, face unidentifiable. This is a visual constraint only and does not identify Eryndor Kest (identity concealed in-story).
 - Akira remains Stage 0; identity, disappearance method, voice source and any Chapter 009 connection remain OPEN.
 - Artwork, lettering, visual QC and publisher approval remain separate and incomplete.
 
@@ -2142,9 +2142,9 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 ### Stage 2 validation — Panels 09–22 (2026-12-28)
 - Source panels P09–P22 remain sequential; no narrative panel added, removed or reordered.
 - Exact dialogue and SFX retained; no new named character, location, prop, ability or clue introduced.
-- P09 establishes the next school-day exit; P10–P13 keep Akira on the near sidewalk and the watcher on the opposite sidewalk with ordinary walking pace and traffic separation.
-- P14 now uses one physically plausible storefront-glass reflection: Akira reflected nearest/foreground, the watcher smaller/far behind in the same pane; no duplicated real body or impossible mirror geometry.
-- P16–P19 maintain the bus-shelter, crossing and side-street route; the watcher remains distant and no sudden displacement is depicted.
+- P09 establishes the next school-day exit; P10–P13 keep Akira on the near sidewalk and Eryndor Kest (identity concealed in-story) on the opposite sidewalk with ordinary walking pace and traffic separation.
+- P14 now uses one physically plausible storefront-glass reflection: Akira reflected nearest/foreground, Eryndor Kest (identity concealed in-story) smaller/far behind in the same pane; no duplicated real body or impossible mirror geometry.
+- P16–P19 maintain the bus-shelter, crossing and side-street route; Eryndor Kest (identity concealed in-story) remains distant and no sudden displacement is depicted.
 - P20 uses one parked-vehicle window reflection only; the apparent lead remains unexplained and is not depicted as confirmed teleportation.
 - P21 preserves Akira's ordinary deep-black eyes; red pupil anomaly remains exclusive to P50.
 - P22 introduces only an ordinary alley entrance; its route and endpoint remain unrevealed.
@@ -2155,9 +2155,9 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 
 ### Stage 3 validation — Panels 23–42 (2026-12-28)
 - Source panels P23–P42 remain sequential; no narrative panel added, removed or reordered. Dialogue and SFX are preserved.
-- P23–P24 keep Akira outside the alley until the watcher walks inward; P25 preserves the bag strap and hand action.
+- P23–P24 keep Akira outside the alley until Eryndor Kest (identity concealed in-story) walks inward; P25 preserves the bag strap and hand action.
 - P26 establishes one continuous narrow alley with fixed pipe runs, one utility cabinet, a closed metal service gate in the terminal masonry wall and one entrance. These landmarks remain fixed through P42.
-- P28 places the watcher near the far cabinet with no visible gap or exit. P29 shows only a passing vehicle's headlight sweep from outside the entrance. P30 matches the alley view with the watcher absent and every fixture unchanged.
+- P28 places Eryndor Kest (identity concealed in-story) near the far cabinet with no visible gap or exit. P29 shows only a passing vehicle's headlight sweep from outside the entrance. P30 matches the alley view with Eryndor Kest (identity concealed in-story) absent and every fixture unchanged.
 - P31–P34 keep Akira's search visual-only; the gate and lock remain closed and intact.
 - P35–P36 depict cold only through Akira's restrained reaction and one hand flex; no frost, mist, breath plume, visible source or supernatural VFX.
 - P37–P40 preserve the empty passage and unknown voice source. P38 shows no speaker or sound-wave graphic; P39 and P40 still provide no answer.
