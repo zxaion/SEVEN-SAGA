@@ -9,7 +9,7 @@
 **Script status:** CANON — assistant-authored script retained under the creator's direct 2026-12-31 delegated story-development authority; no narrative alteration in this pass. Artwork and publication remain separate gates.
 **Target:** 50 panels · vertical scroll · English master  
 **Primary location:** Temporary resting place and surrounding street  
-**Characters:** Akira Kurogane, Amaya Kurogane, Cassian Veyr (reader-facing alias: Cassian Veyr (the Envoy)), unnamed Black Seraphim operatives  
+**Characters:** Akira Kurogane, Amaya Kurogane, Cassian Veyr (reader-facing alias: the Envoy), unnamed Black Seraphim operatives  
 **Chronology:** Direct continuation of Chapter 018's extraction order and Chapter 017's final message.
 
 ## 1. Chapter intent
@@ -45,7 +45,7 @@ The kidnappers leave through a prepared spatial threshold. Akira is left amid th
 
 **Amaya:** Preserve silver-lavender hair, violet eyes, star-shaped earrings, and established outfit. Show fatigue before the attack. The silver seal is stronger than her earlier defensive use, but it is costly and unstable. The crescent mark is visible across her skin only while the seal is active.
 
-**Cassian Veyr (reader-facing alias: Cassian Veyr (the Envoy)):** Immaculate black formal clothing. Controlled posture and economical movement. No new identity, species, or rank.
+**Cassian Veyr (reader-facing alias: the Envoy):** Immaculate black formal clothing. Controlled posture and economical movement. No new identity, species, or rank.
 
 **Black Seraphim operatives:** Unnamed, coordinated silhouettes in restrained dark uniforms. Avoid introducing distinctive insignia or new lore.
 
